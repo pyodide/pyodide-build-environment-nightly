@@ -1,5 +1,15 @@
 {
   "releases": {
+    "20261221": {
+      "version": "20261221",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261221/xbuildenv.tar.bz2",
+      "sha256": "acee4aef42ae8f2df7aa6765620abcf27035f1870f8a7488b4ad28572177db10",
+      "python_version": "3.14.2",
+      "emscripten_version": "5.0.3",
+      "published_at": "2026-12-21T03:25:46Z",
+      "min_pyodide_build_version": "0.26.0",
+      "max_pyodide_build_version": null
+    },
     "20261220": {
       "version": "20261220",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261220/xbuildenv.tar.bz2",
