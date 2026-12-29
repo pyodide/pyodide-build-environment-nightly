@@ -11,10 +11,6 @@ on:
         description: 'The branch to build'
         default: 'main'
         required: false
-      python-version:
-        description: 'The Python version to use'
-        default: '3.14'
-        required: false
 
 permissions: {}
 
@@ -27,7 +23,7 @@ jobs:
     permissions:
       contents: read
     name: Build xbuildenv
-    uses: $/.github/workflows/build-xbuildenv.yml
+    # Not pinned on purpose: the build steps must match the Pyodide tree they build.
+    uses: pyodide/pyodide/.github/workflows/build-xbuildenv.yml@main # zizmor: ignore[unpinned-uses]
     with:
-      branch: ${{ github.event.inputs.branch || 'main' }}
-      python-version: ${{ github.event.inputs.python-version || '3.14' }}
+      ref: ${{ github.event.inputs.branch || 'main' }}
