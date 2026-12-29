@@ -6,6 +6,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import shutil
 import sys
 import tempfile
@@ -26,6 +27,9 @@ DEBUG_METADATA_FILE = REPO_ROOT / "nightly-cross-build-environments-debug.json"
 EMPTY_METADATA = '{"releases": {}}'
 
 MIN_PYODIDE_BUILD_VERSION = "0.26.0"
+
+# A date with an optional suffix, such as 20260608-1 or 20260723-abi_2026_5
+VERSION_PATTERN = re.compile(r"[0-9]{8}([-_][A-Za-z0-9._]+)?")
 
 
 def parse_args() -> argparse.Namespace:
@@ -116,6 +120,8 @@ def _add_entry(
 def main() -> None:
     args = parse_args()
     version = args.version
+    if not VERSION_PATTERN.fullmatch(version):
+        raise SystemExit(f"Not a nightly version tag: {version!r}")
 
     release_url = BASE_URL.format(repo=REPO, version=version, filename=RELEASE_FILENAME)
     debug_url = BASE_URL.format(repo=REPO, version=version, filename=DEBUG_FILENAME)
