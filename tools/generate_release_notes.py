@@ -15,6 +15,7 @@ The data sources inside the tarball at the time of writing this script include:
 import argparse
 import hashlib
 import json
+import os
 import re
 import sys
 import tarfile
@@ -216,6 +217,16 @@ def generate_markdown(
     return "\n".join(lines)
 
 
+def _tarball_path(arg: str | None) -> Path | None:
+    """Resolve a tarball argument, which must be inside the working directory."""
+    if not arg:
+        return None
+    path = os.path.realpath(arg)
+    if not path.startswith(os.path.realpath(os.getcwd()) + os.sep):
+        raise SystemExit(f"Not inside the working directory: {path}")
+    return Path(path)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(
         description="Generate Markdown release notes for a nightly xbuildenv release"
@@ -227,8 +238,8 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    release_path = Path(args.release_tarball) if args.release_tarball else None
-    debug_path = Path(args.debug_tarball) if args.debug_tarball else None
+    release_path = _tarball_path(args.release_tarball)
+    debug_path = _tarball_path(args.debug_tarball)
 
     if release_path and not release_path.exists():
         sys.exit(f"Release tarball not found: {release_path}")
