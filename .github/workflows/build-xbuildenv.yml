@@ -81,7 +81,6 @@ jobs:
       - name: Build Pyodide packages with NumPy v2 enabled (release version)
         working-directory: pyodide_checkout/
         run: |
-          source pyodide_env.sh
           ccache -z
           make -C emsdk
           make -C cpython
@@ -95,7 +94,6 @@ jobs:
         working-directory: pyodide_checkout/
         run: |
           rm dist/pyodide.asm.mjs
-          source pyodide_env.sh
           ccache -z
           PYODIDE_DEBUG=1 make dist/pyodide.asm.mjs
           ccache -s
