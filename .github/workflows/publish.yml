@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       branch:
-        description: "The branch to build"
+        description: "The branch, tag, or commit of pyodide/pyodide to build"
         default: "main"
         required: false
       release_version:
