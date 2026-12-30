@@ -13,6 +13,9 @@ on:
       release_version:
         description: "Required. The version to release, used as the tag and release name (for example 20260608). It must not match an existing tag, so if you're re-running this on the same day to fix a broken nightly, use something like 20260608-1 instead."
         required: true
+      python_version:
+        description: "The host Python version to build with. Defaults to the version in Makefile.envs of what is being built"
+        required: false
 
 permissions: {}
 
@@ -29,6 +32,7 @@ jobs:
     uses: pyodide/pyodide/.github/workflows/build-xbuildenv.yml@main # zizmor: ignore[unpinned-uses]
     with:
       ref: ${{ github.event.inputs.branch || 'main' }}
+      python-version: ${{ github.event.inputs.python_version }}
 
   publish:
     name: Publish cross-build environments
