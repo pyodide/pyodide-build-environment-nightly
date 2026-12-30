@@ -91,6 +91,8 @@ If you would like to verify the provenance and integrity of the release artifact
 ```bash
 gh attestation verify dist/xbuildenv.tar.bz2 --repo pyodide/pyodide-build-environment-nightly
 gh attestation verify dist/xbuildenv-debug.tar.bz2 --repo pyodide/pyodide-build-environment-nightly
+gh attestation verify dist/xbuildenv.tar.gz --repo pyodide/pyodide-build-environment-nightly
+gh attestation verify dist/xbuildenv-debug.tar.gz --repo pyodide/pyodide-build-environment-nightly
 ```
 
 For more details on how to use the `gh attestation` command, please refer to the the [GitHub CLI documentation](https://cli.github.com/manual/gh_attestation_verify).
