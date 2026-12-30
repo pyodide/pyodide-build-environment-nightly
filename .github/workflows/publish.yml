@@ -65,6 +65,8 @@ jobs:
           subject-path: |
             dist/xbuildenv.tar.bz2
             dist/xbuildenv-debug.tar.bz2
+            dist/xbuildenv.tar.gz
+            dist/xbuildenv-debug.tar.gz
 
       - name: Calc release version
         id: release_version
@@ -89,6 +91,8 @@ jobs:
         run: |
           gh attestation verify dist/xbuildenv.tar.bz2 --repo $GITHUB_REPOSITORY
           gh attestation verify dist/xbuildenv-debug.tar.bz2 --repo $GITHUB_REPOSITORY
+          gh attestation verify dist/xbuildenv.tar.gz --repo $GITHUB_REPOSITORY
+          gh attestation verify dist/xbuildenv-debug.tar.gz --repo $GITHUB_REPOSITORY
 
       - name: Create and push tag
         run: |
@@ -120,7 +124,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           RELEASE_VERSION: ${{ steps.release_version.outputs.release_version }}
         run: |
-          gh release create "$RELEASE_VERSION" dist/*.tar.bz2 \
+          gh release create "$RELEASE_VERSION" dist/*.tar.bz2 dist/*.tar.gz \
             --title "$RELEASE_VERSION" \
             --notes-file release-notes.md
 
