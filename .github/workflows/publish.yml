@@ -113,15 +113,23 @@ jobs:
         with:
           enable-cache: false
 
-      - name: Generate release notes
+      - name: Write the release notes
         env:
           RELEASE_VERSION: ${{ steps.release_version.outputs.release_version }}
         run: |
-          uv run tools/generate_release_notes.py \
-            "$RELEASE_VERSION" \
-            dist/xbuildenv.tar.bz2 \
-            dist/xbuildenv-debug.tar.bz2 \
-            > release-notes.md
+          {
+            echo "# Pyodide nightly cross-build environment $RELEASE_VERSION"
+            echo
+            if [[ -f dist/xbuildenv-summary.md ]]; then
+              cat dist/xbuildenv-summary.md
+              echo
+            fi
+            echo "## SHA-256 checksums"
+            echo
+            echo '```'
+            (cd dist && sha256sum xbuildenv*.tar.*)
+            echo '```'
+          } > release-notes.md
 
       - name: Create GitHub release with these wheels
         env:
@@ -132,11 +140,20 @@ jobs:
             --title "$RELEASE_VERSION" \
             --notes-file release-notes.md
 
+      - name: Checkout the release tools from Pyodide
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: pyodide/pyodide
+          ref: main
+          path: pyodide
+          sparse-checkout: tools
+          persist-credentials: false
+
       - name: Update cross-build environments metadata
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VERSION: ${{ steps.release_version.outputs.release_version }}
-        run: uv run tools/update_nightly_cross_build_releases.py "$VERSION"
+        run: uv run pyodide/tools/update_cross_build_releases.py "$VERSION" --nightly
 
       - name: Commit and push metadata updates
         env:
