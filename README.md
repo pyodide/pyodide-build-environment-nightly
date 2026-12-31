@@ -91,6 +91,8 @@ If you would like to verify the provenance and integrity of the release artifact
 ```bash
 gh attestation verify dist/xbuildenv.tar.bz2 --repo pyodide/pyodide-build-environment-nightly
 gh attestation verify dist/xbuildenv-debug.tar.bz2 --repo pyodide/pyodide-build-environment-nightly
+gh attestation verify dist/xbuildenv.tar.gz --repo pyodide/pyodide-build-environment-nightly
+gh attestation verify dist/xbuildenv-debug.tar.gz --repo pyodide/pyodide-build-environment-nightly
 ```
 
 For more details on how to use the `gh attestation` command, please refer to the the [GitHub CLI documentation](https://cli.github.com/manual/gh_attestation_verify).
@@ -99,7 +101,18 @@ For more information on attestations, please refer to the [GitHub Attestations d
 
 ## 📝 Maintainer Notes
 
-The build environment is periodically built and released by GHA.
+This repository holds the workflows that publish the nightly cross-build environments, their metadata, and this documentation. Everything that decides how an environment is built and described lives in [pyodide/pyodide](https://github.com/pyodide/pyodide):
 
-Otherwise, if you want to manually trigger a build, you can create a new tag.
-Creating a tag will trigger a GHA workflow that builds the cross build environment and uploads it as a release asset.
+- `.github/workflows/build-xbuildenv.yml` builds the release and debug environments. Pyodide's own CI runs it as well.
+- `tools/create_xbuildenv.py` assembles an environment and writes the summary of its contents that the release notes show.
+- `tools/update_cross_build_releases.py` updates the two metadata files in this repository.
+
+A nightly is published every day at 03:00 UTC from the `main` branch of Pyodide.
+
+To publish one by hand, run the "Release Cross-build environment" workflow with these inputs:
+
+- `branch`: the branch, tag, or commit of Pyodide to build, such as `abi_2026_5`.
+- `release_version`: the tag for the release. It must be new, so a second release on the same day needs a suffix, such as `20260608-1`.
+- `python_version`: optional, the host Python version to build with. The default is the version in `Makefile.envs` of what is being built.
+
+From a Pyodide checkout, `python tools/release_nightly_xbuildenv.py` starts that workflow for the current branch.
