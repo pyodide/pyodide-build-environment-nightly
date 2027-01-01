@@ -1,2394 +1,2164 @@
 {
   "releases": {
+    "20270101": {
+      "version": "20270101",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20270101/xbuildenv.tar.bz2",
+      "python_version": "3.14.2",
+      "emscripten_version": "5.0.3",
+      "sha256": "1b7c18c7a6e163df9f27c8dcc212c94bf0ce29c5f3879efba21e165d8bae073a",
+      "published_at": "2027-01-01T03:20:50Z",
+      "min_pyodide_build_version": "0.26.0"
+    },
     "20261231": {
       "version": "20261231",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261231/xbuildenv.tar.bz2",
-      "sha256": "3a6da6feac1df056ca404225ad0f7469b7b65a583c008765fca9efe1d1969872",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "3a6da6feac1df056ca404225ad0f7469b7b65a583c008765fca9efe1d1969872",
       "published_at": "2026-12-31T03:29:58Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261230": {
       "version": "20261230",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261230/xbuildenv.tar.bz2",
-      "sha256": "2d7ee9e34566ec590a996a680869d576559502a4e3f79187dfa2b9f3a05fb9ee",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "2d7ee9e34566ec590a996a680869d576559502a4e3f79187dfa2b9f3a05fb9ee",
       "published_at": "2026-12-30T03:29:23Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261223": {
       "version": "20261223",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261223/xbuildenv.tar.bz2",
-      "sha256": "2c12b7089faa69b5aa6481df919b141d4cf9b8c7505b39a23d697aba6fb566d7",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "2c12b7089faa69b5aa6481df919b141d4cf9b8c7505b39a23d697aba6fb566d7",
       "published_at": "2026-12-23T03:21:51Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261222": {
       "version": "20261222",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261222/xbuildenv.tar.bz2",
-      "sha256": "b157497f03630354eaebf5191d5b34a4480d35da46956c7545db60506d1b4004",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "b157497f03630354eaebf5191d5b34a4480d35da46956c7545db60506d1b4004",
       "published_at": "2026-12-22T03:25:28Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261221": {
       "version": "20261221",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261221/xbuildenv.tar.bz2",
-      "sha256": "acee4aef42ae8f2df7aa6765620abcf27035f1870f8a7488b4ad28572177db10",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "acee4aef42ae8f2df7aa6765620abcf27035f1870f8a7488b4ad28572177db10",
       "published_at": "2026-12-21T03:25:46Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261220": {
       "version": "20261220",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261220/xbuildenv.tar.bz2",
-      "sha256": "602dc4ba74fcdf47ba3db6afc3f69eea98b6fab38e9d25a29a7650af0963dcef",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "602dc4ba74fcdf47ba3db6afc3f69eea98b6fab38e9d25a29a7650af0963dcef",
       "published_at": "2026-12-20T03:25:55Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261219": {
       "version": "20261219",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261219/xbuildenv.tar.bz2",
-      "sha256": "9faf302792c44ce256cc8cd47380b9e1f335c257f8120bacc317f8ed2baff923",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "9faf302792c44ce256cc8cd47380b9e1f335c257f8120bacc317f8ed2baff923",
       "published_at": "2026-12-19T03:37:07Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261218": {
       "version": "20261218",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261218/xbuildenv.tar.bz2",
-      "sha256": "9ec50a7bdf7aa89e1d864459097247eec63ab142ff6b11b59dd024bdde38cea6",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "9ec50a7bdf7aa89e1d864459097247eec63ab142ff6b11b59dd024bdde38cea6",
       "published_at": "2026-12-18T03:30:34Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261217": {
       "version": "20261217",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261217/xbuildenv.tar.bz2",
-      "sha256": "853cdff53e9c4f93fa13ecb6eb965195c7218c4694afb2be42a661035b7175b8",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "853cdff53e9c4f93fa13ecb6eb965195c7218c4694afb2be42a661035b7175b8",
       "published_at": "2026-12-17T03:35:43Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261216": {
       "version": "20261216",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261216/xbuildenv.tar.bz2",
-      "sha256": "abcab3ae83929202277fb323a37197136cb76af2077f6aaf453d516ea73cbf34",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "abcab3ae83929202277fb323a37197136cb76af2077f6aaf453d516ea73cbf34",
       "published_at": "2026-12-16T03:26:04Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261215": {
       "version": "20261215",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261215/xbuildenv.tar.bz2",
-      "sha256": "99b938886528ae61e6906c3b7ac75d4e3e41d09a7ab86214ebdc17c4dd509633",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "99b938886528ae61e6906c3b7ac75d4e3e41d09a7ab86214ebdc17c4dd509633",
       "published_at": "2026-12-15T03:29:17Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261214": {
       "version": "20261214",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261214/xbuildenv.tar.bz2",
-      "sha256": "564aa13dace241e9c340dffbf8e0aab7b2106e3acea7f18876c2dd19469d1574",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "564aa13dace241e9c340dffbf8e0aab7b2106e3acea7f18876c2dd19469d1574",
       "published_at": "2026-12-14T18:28:38Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261213": {
       "version": "20261213",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261213/xbuildenv.tar.bz2",
-      "sha256": "1d5c3f3e6b8cc2d0e1f1ed6065612bdb7be5ca8c52c2d2d0cddf2607bb5d4326",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "1d5c3f3e6b8cc2d0e1f1ed6065612bdb7be5ca8c52c2d2d0cddf2607bb5d4326",
       "published_at": "2026-12-13T17:15:14Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261212": {
       "version": "20261212",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261212/xbuildenv.tar.bz2",
-      "sha256": "dac1752cd9ac9fc93cf6cd7af7ffaeef9a11953b118a43f20a19a4e66474402c",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "dac1752cd9ac9fc93cf6cd7af7ffaeef9a11953b118a43f20a19a4e66474402c",
       "published_at": "2026-12-12T18:05:21Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261211": {
       "version": "20261211",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261211/xbuildenv.tar.bz2",
-      "sha256": "2010ba70b50beda15b4b50e3a767721710a44e65f4b05701d45608cc48f873a4",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "2010ba70b50beda15b4b50e3a767721710a44e65f4b05701d45608cc48f873a4",
       "published_at": "2026-12-11T19:11:17Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261210": {
       "version": "20261210",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261210/xbuildenv.tar.bz2",
-      "sha256": "ddbda0aeb620ab90fae3bfa21e90d69bb93854d42b09b9804fcd909fa09de2b6",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "ddbda0aeb620ab90fae3bfa21e90d69bb93854d42b09b9804fcd909fa09de2b6",
       "published_at": "2026-12-10T17:59:06Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261209": {
       "version": "20261209",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261209/xbuildenv.tar.bz2",
-      "sha256": "3b362eb774a9a3c5d30550c2742e589c8b82d757c7d97c2ad4876ba9d6526f59",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "3b362eb774a9a3c5d30550c2742e589c8b82d757c7d97c2ad4876ba9d6526f59",
       "published_at": "2026-12-09T16:16:06Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261208": {
       "version": "20261208",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261208/xbuildenv.tar.bz2",
-      "sha256": "0f83115d214a7bb9e89aff4120ca927c7bda96da3ebc2d9df10a1d33ddd2e16b",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "0f83115d214a7bb9e89aff4120ca927c7bda96da3ebc2d9df10a1d33ddd2e16b",
       "published_at": "2026-12-08T14:09:36Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261207": {
       "version": "20261207",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261207/xbuildenv.tar.bz2",
-      "sha256": "e0d56262b6b1104aded3acc1d716c8469c8a657abb0df6d0f1570973cb883f8c",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "e0d56262b6b1104aded3acc1d716c8469c8a657abb0df6d0f1570973cb883f8c",
       "published_at": "2026-12-07T12:54:38Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261206": {
       "version": "20261206",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261206/xbuildenv.tar.bz2",
-      "sha256": "6d83aad56dfc002ecd2077d453f655709ef29482e3051cd9ee6f8adfe12bee0a",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "6d83aad56dfc002ecd2077d453f655709ef29482e3051cd9ee6f8adfe12bee0a",
       "published_at": "2026-12-06T11:39:57Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261205": {
       "version": "20261205",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261205/xbuildenv.tar.bz2",
-      "sha256": "bf8c3c8360f109b333095a4417a20f98e56c74f3e4392f602268855349f5c7ad",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "bf8c3c8360f109b333095a4417a20f98e56c74f3e4392f602268855349f5c7ad",
       "published_at": "2026-12-05T11:41:18Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261204": {
       "version": "20261204",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261204/xbuildenv.tar.bz2",
-      "sha256": "79e424403859249f52b723cc356df3dedccdfd13b154789ec7c0035a7373e7bc",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "79e424403859249f52b723cc356df3dedccdfd13b154789ec7c0035a7373e7bc",
       "published_at": "2026-12-04T04:07:26Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261203": {
       "version": "20261203",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261203/xbuildenv.tar.bz2",
-      "sha256": "c36fcb37471af5b959c19a842b01e58d566769602d32ccd38be8a2b750827b41",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "c36fcb37471af5b959c19a842b01e58d566769602d32ccd38be8a2b750827b41",
       "published_at": "2026-12-03T01:48:04Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261201": {
       "version": "20261201",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261201/xbuildenv.tar.bz2",
-      "sha256": "145177e6f5e7a30bc97b9820b9504cd45e0650a0f3eea9b944aebfaa5aa2847b",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "145177e6f5e7a30bc97b9820b9504cd45e0650a0f3eea9b944aebfaa5aa2847b",
       "published_at": "2026-12-01T20:27:09Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261130": {
       "version": "20261130",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261130/xbuildenv.tar.bz2",
-      "sha256": "b0612504824ab3d05f11d474d0a30b317ad136a2e92f8bf31a9d8fce175a1e24",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "b0612504824ab3d05f11d474d0a30b317ad136a2e92f8bf31a9d8fce175a1e24",
       "published_at": "2026-11-30T12:54:17Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261129": {
       "version": "20261129",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261129/xbuildenv.tar.bz2",
-      "sha256": "3c4dc3463dc7f21caea0b36ab496a0740b97d9054607b0fa7757165501354f77",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "3c4dc3463dc7f21caea0b36ab496a0740b97d9054607b0fa7757165501354f77",
       "published_at": "2026-11-29T11:35:24Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261128": {
       "version": "20261128",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261128/xbuildenv.tar.bz2",
-      "sha256": "0a9ba7414c6d816a4874072a971ec3c80bcd65eaa53337dc3cc0a34f69ad798c",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "0a9ba7414c6d816a4874072a971ec3c80bcd65eaa53337dc3cc0a34f69ad798c",
       "published_at": "2026-11-28T11:36:42Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261127": {
       "version": "20261127",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261127/xbuildenv.tar.bz2",
-      "sha256": "f24f36f66811f66d6fa1d49e604a62777c11f467796f3066a5d7745322e406cb",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "f24f36f66811f66d6fa1d49e604a62777c11f467796f3066a5d7745322e406cb",
       "published_at": "2026-11-27T12:06:44Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261126": {
       "version": "20261126",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261126/xbuildenv.tar.bz2",
-      "sha256": "9ad3d4de7bcec82b85f1f923b60566ab1df50f74ab4c0dc5d5298c0fb12db18a",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "9ad3d4de7bcec82b85f1f923b60566ab1df50f74ab4c0dc5d5298c0fb12db18a",
       "published_at": "2026-11-26T12:01:37Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261125": {
       "version": "20261125",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261125/xbuildenv.tar.bz2",
-      "sha256": "3d5fbde04c6aea95c2e874aaab998d93b49e91f342eb82d053321fcf3cc16805",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "3d5fbde04c6aea95c2e874aaab998d93b49e91f342eb82d053321fcf3cc16805",
       "published_at": "2026-11-25T12:17:17Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261124": {
       "version": "20261124",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261124/xbuildenv.tar.bz2",
-      "sha256": "2ee054573441734831be0f9ddd2fd407b3f2ffa5c46a750f247400a043c83977",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "2ee054573441734831be0f9ddd2fd407b3f2ffa5c46a750f247400a043c83977",
       "published_at": "2026-11-24T13:26:37Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261122": {
       "version": "20261122",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261122/xbuildenv.tar.bz2",
-      "sha256": "fd71fbecd13b014e3673f62d3ea409b990fa0d72e89bccc2f380ae31973bc26c",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "fd71fbecd13b014e3673f62d3ea409b990fa0d72e89bccc2f380ae31973bc26c",
       "published_at": "2026-11-22T10:50:47Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261121": {
       "version": "20261121",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261121/xbuildenv.tar.bz2",
-      "sha256": "18a0d6311f75be30f6bb3052c27dc495f7dd240e138a38f91e6877fe2cfe61ce",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "18a0d6311f75be30f6bb3052c27dc495f7dd240e138a38f91e6877fe2cfe61ce",
       "published_at": "2026-11-21T10:55:53Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261120": {
       "version": "20261120",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261120/xbuildenv.tar.bz2",
-      "sha256": "38df008e3857f0cbfd93e441441d69609424e4dad1aa3a3db2d272f7b7b6fd35",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "38df008e3857f0cbfd93e441441d69609424e4dad1aa3a3db2d272f7b7b6fd35",
       "published_at": "2026-11-20T11:04:20Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261119": {
       "version": "20261119",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261119/xbuildenv.tar.bz2",
-      "sha256": "8defc50c0dd7dbcea6a9a8dac174c21d79ccf63bcc63c4cd8c0b1bf21252229d",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "8defc50c0dd7dbcea6a9a8dac174c21d79ccf63bcc63c4cd8c0b1bf21252229d",
       "published_at": "2026-11-19T11:34:01Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261110": {
       "version": "20261110",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261110/xbuildenv.tar.bz2",
-      "sha256": "ef23c7e19b0f889945e414f8e46d447b3b98cb89d9d77670b74fca92b03fecc7",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "ef23c7e19b0f889945e414f8e46d447b3b98cb89d9d77670b74fca92b03fecc7",
       "published_at": "2026-11-10T11:10:52Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261109": {
       "version": "20261109",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261109/xbuildenv.tar.bz2",
-      "sha256": "b4b6abec5120d32c4965d83a3dd0df0ddb2fe256f61b77ffb843d9d4eb14d0f6",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "b4b6abec5120d32c4965d83a3dd0df0ddb2fe256f61b77ffb843d9d4eb14d0f6",
       "published_at": "2026-11-09T11:07:06Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261107": {
       "version": "20261107",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261107/xbuildenv.tar.bz2",
-      "sha256": "7603f34e85144f06a31b13b10d65f66410a237f9f66283b610edecb5714437db",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "7603f34e85144f06a31b13b10d65f66410a237f9f66283b610edecb5714437db",
       "published_at": "2026-11-07T09:57:38Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261106": {
       "version": "20261106",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261106/xbuildenv.tar.bz2",
-      "sha256": "9470bd667a4660c215e940ea35266b05fa24daf16111affef9b52ac5cdba9401",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "9470bd667a4660c215e940ea35266b05fa24daf16111affef9b52ac5cdba9401",
       "published_at": "2026-11-06T10:38:14Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261105": {
       "version": "20261105",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261105/xbuildenv.tar.bz2",
-      "sha256": "14d9a01513af8fd90b107b0a0241566ae5f4ab9f61b2a08790ad865dde16825f",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "14d9a01513af8fd90b107b0a0241566ae5f4ab9f61b2a08790ad865dde16825f",
       "published_at": "2026-11-05T10:35:56Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261104": {
       "version": "20261104",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261104/xbuildenv.tar.bz2",
-      "sha256": "5d9281011de3eb7d9c30be7fd8937b6103890ed409ed95810e40642c41c2fa65",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "5d9281011de3eb7d9c30be7fd8937b6103890ed409ed95810e40642c41c2fa65",
       "published_at": "2026-11-04T10:40:40Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261103": {
       "version": "20261103",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261103/xbuildenv.tar.bz2",
-      "sha256": "894512885d37302bd73e56e82a1151586147eca8c32971d193f6404e6fb2c813",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "894512885d37302bd73e56e82a1151586147eca8c32971d193f6404e6fb2c813",
       "published_at": "2026-11-03T10:48:01Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261102": {
       "version": "20261102",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261102/xbuildenv.tar.bz2",
-      "sha256": "7421645038a22208bc140cbb672f04ca409ebf88b4e107e15bbef6d9a5fa0d7d",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "7421645038a22208bc140cbb672f04ca409ebf88b4e107e15bbef6d9a5fa0d7d",
       "published_at": "2026-11-02T10:33:36Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261101": {
       "version": "20261101",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261101/xbuildenv.tar.bz2",
-      "sha256": "37883556fe21b6435172b3d784c9689d06a404dbafd810f395f2445b5ae346b7",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "37883556fe21b6435172b3d784c9689d06a404dbafd810f395f2445b5ae346b7",
       "published_at": "2026-11-01T10:26:52Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261031": {
       "version": "20261031",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261031/xbuildenv.tar.bz2",
-      "sha256": "94a7eb1eb1de699bc1432709adf2cdd29ffc7834c4ed7f4104c2cd77769b3b97",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "94a7eb1eb1de699bc1432709adf2cdd29ffc7834c4ed7f4104c2cd77769b3b97",
       "published_at": "2026-10-31T09:37:22Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261030": {
       "version": "20261030",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261030/xbuildenv.tar.bz2",
-      "sha256": "eb3cfefe40f1ff84d417e392149a29670615a685ef1c5a705a90ee73ee1c8466",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "eb3cfefe40f1ff84d417e392149a29670615a685ef1c5a705a90ee73ee1c8466",
       "published_at": "2026-10-30T09:48:15Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261029": {
       "version": "20261029",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261029/xbuildenv.tar.bz2",
-      "sha256": "0b0958f33cf3e69167eae41bbc42e475080a63c49c7eb07c0e47d762b7448705",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "0b0958f33cf3e69167eae41bbc42e475080a63c49c7eb07c0e47d762b7448705",
       "published_at": "2026-10-29T09:40:37Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261028": {
       "version": "20261028",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261028/xbuildenv.tar.bz2",
-      "sha256": "fddb99ceab88a28ec95e14e0b7ed9f85ef3cdea13c33654e25737d889ec7660f",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "fddb99ceab88a28ec95e14e0b7ed9f85ef3cdea13c33654e25737d889ec7660f",
       "published_at": "2026-10-28T09:43:09Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261027": {
       "version": "20261027",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261027/xbuildenv.tar.bz2",
-      "sha256": "a3b859ae94d295fd6736b017bdda96c5eb92f7d60afd8d42fc1275afcae2c09f",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "a3b859ae94d295fd6736b017bdda96c5eb92f7d60afd8d42fc1275afcae2c09f",
       "published_at": "2026-10-27T09:04:17Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261026": {
       "version": "20261026",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261026/xbuildenv.tar.bz2",
-      "sha256": "d229568f27f006f26bfb0d9734e708705795520012ea3a51f899550cab2b6b4a",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "d229568f27f006f26bfb0d9734e708705795520012ea3a51f899550cab2b6b4a",
       "published_at": "2026-10-26T08:48:38Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261025": {
       "version": "20261025",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261025/xbuildenv.tar.bz2",
-      "sha256": "91e9eb94dec51525d923c2b842f7ee1837be3d93d83256ba19ad835687edcf85",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "91e9eb94dec51525d923c2b842f7ee1837be3d93d83256ba19ad835687edcf85",
       "published_at": "2026-10-25T08:27:59Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261024": {
       "version": "20261024",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261024/xbuildenv.tar.bz2",
-      "sha256": "6450b9b5970a420eac555236db77d87b375f5bbe02ac0d312444cb40b86c858a",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "6450b9b5970a420eac555236db77d87b375f5bbe02ac0d312444cb40b86c858a",
       "published_at": "2026-10-24T08:18:05Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261023": {
       "version": "20261023",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261023/xbuildenv.tar.bz2",
-      "sha256": "2c28b05bfc395fc20891945d6c2854015dbbeca9e550cabcae2cba39a6134956",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "2c28b05bfc395fc20891945d6c2854015dbbeca9e550cabcae2cba39a6134956",
       "published_at": "2026-10-23T08:37:23Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261022": {
       "version": "20261022",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261022/xbuildenv.tar.bz2",
-      "sha256": "4375d411b599217c637e01af0a0c2a01ff8b9afc3b54ef44081c019e4f8cae70",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "4375d411b599217c637e01af0a0c2a01ff8b9afc3b54ef44081c019e4f8cae70",
       "published_at": "2026-10-22T08:38:47Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261021": {
       "version": "20261021",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261021/xbuildenv.tar.bz2",
-      "sha256": "abc39996f50c471c90f880d3ca4a3d73a5773f15920c683459a1ecde84289a48",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "abc39996f50c471c90f880d3ca4a3d73a5773f15920c683459a1ecde84289a48",
       "published_at": "2026-10-21T08:40:01Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261020": {
       "version": "20261020",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261020/xbuildenv.tar.bz2",
-      "sha256": "12327c5420fa59bd7c5ae90ef72d356bef2381cc5c781372aa9a010e3ab4e0d3",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "12327c5420fa59bd7c5ae90ef72d356bef2381cc5c781372aa9a010e3ab4e0d3",
       "published_at": "2026-10-20T08:37:33Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261019": {
       "version": "20261019",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261019/xbuildenv.tar.bz2",
-      "sha256": "78a91f0100be662f44deaed866424e5114a5ae23b6023e780db6a38af8c46e68",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "78a91f0100be662f44deaed866424e5114a5ae23b6023e780db6a38af8c46e68",
       "published_at": "2026-10-19T08:46:21Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261018": {
       "version": "20261018",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261018/xbuildenv.tar.bz2",
-      "sha256": "4f3e7641b8624b1958cc6f67e96288b09638583a1cbb2b8653c435b459658494",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "4f3e7641b8624b1958cc6f67e96288b09638583a1cbb2b8653c435b459658494",
       "published_at": "2026-10-18T07:57:13Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261017": {
       "version": "20261017",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261017/xbuildenv.tar.bz2",
-      "sha256": "cd6866ccbf94075a2e41732588083dcb60a09ff25aca26e1824bab25e374b5f3",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "cd6866ccbf94075a2e41732588083dcb60a09ff25aca26e1824bab25e374b5f3",
       "published_at": "2026-10-17T07:39:17Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261016": {
       "version": "20261016",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261016/xbuildenv.tar.bz2",
-      "sha256": "fe15fee2ea2ac206df37c0b7d61ae605ff67fb2e21255bf2e8873deabc202e85",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "fe15fee2ea2ac206df37c0b7d61ae605ff67fb2e21255bf2e8873deabc202e85",
       "published_at": "2026-10-16T08:13:27Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261015": {
       "version": "20261015",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261015/xbuildenv.tar.bz2",
-      "sha256": "d36d6004b9bc194ce5085171c7c1d1f30146c07f0b58f832cb9660a37640c01a",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "d36d6004b9bc194ce5085171c7c1d1f30146c07f0b58f832cb9660a37640c01a",
       "published_at": "2026-10-15T08:23:57Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261014": {
       "version": "20261014",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261014/xbuildenv.tar.bz2",
-      "sha256": "06d3ac37a8887adf03fd1cf7b792694e692706e683116c91b6ed77555337f17d",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "06d3ac37a8887adf03fd1cf7b792694e692706e683116c91b6ed77555337f17d",
       "published_at": "2026-10-14T08:42:16Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261013": {
       "version": "20261013",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261013/xbuildenv.tar.bz2",
-      "sha256": "35bb0a963baa5d87864aad784845b0bf8ef7946d17b8e266ca4747db2552925b",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "35bb0a963baa5d87864aad784845b0bf8ef7946d17b8e266ca4747db2552925b",
       "published_at": "2026-10-13T10:25:20Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261012": {
       "version": "20261012",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261012/xbuildenv.tar.bz2",
-      "sha256": "48f09fe06a5d16003af337868a8e678397ee65547267f2195dd97e8212403d6e",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "48f09fe06a5d16003af337868a8e678397ee65547267f2195dd97e8212403d6e",
       "published_at": "2026-10-12T10:33:02Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261011": {
       "version": "20261011",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261011/xbuildenv.tar.bz2",
-      "sha256": "b5800500c10c4a3de91befa819081a34bec93a5f925d5969351ebce3ca97c46a",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "b5800500c10c4a3de91befa819081a34bec93a5f925d5969351ebce3ca97c46a",
       "published_at": "2026-10-11T10:01:09Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261010": {
       "version": "20261010",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261010/xbuildenv.tar.bz2",
-      "sha256": "19d90abf060c1ec9c56cc6d32204ba523745575dbeb79f76994d8380b2c7ef43",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "19d90abf060c1ec9c56cc6d32204ba523745575dbeb79f76994d8380b2c7ef43",
       "published_at": "2026-10-10T09:48:27Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261009": {
       "version": "20261009",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261009/xbuildenv.tar.bz2",
-      "sha256": "703df6062429c702827b8ec8c60985b580cbf61158c386b0c0fb695b6ced9359",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "703df6062429c702827b8ec8c60985b580cbf61158c386b0c0fb695b6ced9359",
       "published_at": "2026-10-09T10:07:51Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261008": {
       "version": "20261008",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261008/xbuildenv.tar.bz2",
-      "sha256": "cfdcb677b5cd19e9a0c21405729fc928c5477e7b92936de26751ff57c4c6e870",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "cfdcb677b5cd19e9a0c21405729fc928c5477e7b92936de26751ff57c4c6e870",
       "published_at": "2026-10-08T10:15:12Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261007": {
       "version": "20261007",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261007/xbuildenv.tar.bz2",
-      "sha256": "1cc2aaf089aac400c107d01ff35446d58061f651b9871c4c95995bf5c049888d",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "1cc2aaf089aac400c107d01ff35446d58061f651b9871c4c95995bf5c049888d",
       "published_at": "2026-10-07T10:02:42Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261006": {
       "version": "20261006",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261006/xbuildenv.tar.bz2",
-      "sha256": "f342a069f9b5ae30aa807575fd43aec0a8d2c80370e08b381903ef6e204ea4ac",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "f342a069f9b5ae30aa807575fd43aec0a8d2c80370e08b381903ef6e204ea4ac",
       "published_at": "2026-10-06T10:08:06Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261005": {
       "version": "20261005",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261005/xbuildenv.tar.bz2",
-      "sha256": "b2831d8bdfbc4d9e8f734a428552f8e99c53bfa034693f3ce98dae2bc990d84d",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "b2831d8bdfbc4d9e8f734a428552f8e99c53bfa034693f3ce98dae2bc990d84d",
       "published_at": "2026-10-05T10:18:37Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261004": {
       "version": "20261004",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261004/xbuildenv.tar.bz2",
-      "sha256": "f416fb74d7117bb85f388833d44455929f03316ab278b483e3e0a3626d2fc2cc",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "f416fb74d7117bb85f388833d44455929f03316ab278b483e3e0a3626d2fc2cc",
       "published_at": "2026-10-04T09:30:11Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261003": {
       "version": "20261003",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261003/xbuildenv.tar.bz2",
-      "sha256": "3dcecd87564421f0b57229bf6633eb4d5892018e48c87d5e872fc061c5c74f76",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "3dcecd87564421f0b57229bf6633eb4d5892018e48c87d5e872fc061c5c74f76",
       "published_at": "2026-10-03T09:15:17Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261002": {
       "version": "20261002",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261002/xbuildenv.tar.bz2",
-      "sha256": "dc264d147fccd3531bbf8883096d0492097f1988dab3ba67956bb940ef3d52ed",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "dc264d147fccd3531bbf8883096d0492097f1988dab3ba67956bb940ef3d52ed",
       "published_at": "2026-10-02T09:42:29Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20261001": {
       "version": "20261001",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20261001/xbuildenv.tar.bz2",
-      "sha256": "c763bff8c9bec3d5c8e69305702101bc68de192b3a646ceb5e4d6b067a1ffd88",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "c763bff8c9bec3d5c8e69305702101bc68de192b3a646ceb5e4d6b067a1ffd88",
       "published_at": "2026-10-01T10:08:44Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260930": {
       "version": "20260930",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260930/xbuildenv.tar.bz2",
-      "sha256": "81a0565525a7fc55d8d7262e3744f376bc36c05a8e04ff040da26666bad0ed5b",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "81a0565525a7fc55d8d7262e3744f376bc36c05a8e04ff040da26666bad0ed5b",
       "published_at": "2026-09-30T09:40:05Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260929": {
       "version": "20260929",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260929/xbuildenv.tar.bz2",
-      "sha256": "e3908dbb8743b49e043802c320d1044d7ded3599a7d44ed49142c28ef6baae22",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "e3908dbb8743b49e043802c320d1044d7ded3599a7d44ed49142c28ef6baae22",
       "published_at": "2026-09-29T09:46:05Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260928": {
       "version": "20260928",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260928/xbuildenv.tar.bz2",
-      "sha256": "090706787c30c03c70813917f158e2cc85ed0fdeddb425e884d0ad06a1fa2d3a",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "090706787c30c03c70813917f158e2cc85ed0fdeddb425e884d0ad06a1fa2d3a",
       "published_at": "2026-09-28T09:38:09Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260927": {
       "version": "20260927",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260927/xbuildenv.tar.bz2",
-      "sha256": "8f8f8e914a719a58c45b70559a98a034ef6529ac1537ec021c3b8d190eff9f87",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "8f8f8e914a719a58c45b70559a98a034ef6529ac1537ec021c3b8d190eff9f87",
       "published_at": "2026-09-27T09:15:48Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260926": {
       "version": "20260926",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260926/xbuildenv.tar.bz2",
-      "sha256": "3aeccd0044349140f2e5333ba1caf16ed12b20ff915b7eaac3e10617ae1b7bab",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "3aeccd0044349140f2e5333ba1caf16ed12b20ff915b7eaac3e10617ae1b7bab",
       "published_at": "2026-09-26T08:34:21Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260925": {
       "version": "20260925",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260925/xbuildenv.tar.bz2",
-      "sha256": "bf3d1bb10aa6b5615a712881f8008d5da10a214736acf5b26e3e6c2f75f1ae43",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "bf3d1bb10aa6b5615a712881f8008d5da10a214736acf5b26e3e6c2f75f1ae43",
       "published_at": "2026-09-25T08:51:56Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260924": {
       "version": "20260924",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260924/xbuildenv.tar.bz2",
-      "sha256": "f965fb10e170c98ba5f8aa152c1d659b6b785e1fe41df892710108c83526c0f5",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "f965fb10e170c98ba5f8aa152c1d659b6b785e1fe41df892710108c83526c0f5",
       "published_at": "2026-09-24T08:28:33Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260923": {
       "version": "20260923",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260923/xbuildenv.tar.bz2",
-      "sha256": "7ac36b64d8ffd4ed299f0fe7704552f22495cf8eb44c75c9c30af3ba74a5f9a2",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "7ac36b64d8ffd4ed299f0fe7704552f22495cf8eb44c75c9c30af3ba74a5f9a2",
       "published_at": "2026-09-23T08:38:53Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260922": {
       "version": "20260922",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260922/xbuildenv.tar.bz2",
-      "sha256": "1bbd7fccaba32a2264ee3a19936e37da4de29bc425f9bc58d09203b171492521",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "1bbd7fccaba32a2264ee3a19936e37da4de29bc425f9bc58d09203b171492521",
       "published_at": "2026-09-22T08:21:14Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260921": {
       "version": "20260921",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260921/xbuildenv.tar.bz2",
-      "sha256": "9866f407868a5a5319418b87da2eda35aae1392bf8e2ec083f7396f6e5043987",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "9866f407868a5a5319418b87da2eda35aae1392bf8e2ec083f7396f6e5043987",
       "published_at": "2026-09-21T08:52:32Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260920": {
       "version": "20260920",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260920/xbuildenv.tar.bz2",
-      "sha256": "55e0246f0af9b5eab0fcf7f5e87e888c2b6d3172c6477c99e5c8cf99b2e0607f",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "55e0246f0af9b5eab0fcf7f5e87e888c2b6d3172c6477c99e5c8cf99b2e0607f",
       "published_at": "2026-09-20T08:35:40Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260919": {
       "version": "20260919",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260919/xbuildenv.tar.bz2",
-      "sha256": "c6f73f0ab6f4857796f312d9c838d14179d4ebe3952423c210b10b1a7c673ee0",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "c6f73f0ab6f4857796f312d9c838d14179d4ebe3952423c210b10b1a7c673ee0",
       "published_at": "2026-09-19T08:11:32Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260918": {
       "version": "20260918",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260918/xbuildenv.tar.bz2",
-      "sha256": "9bbae5e76bb61d1a36a47809acd749b9313ed78778b1d4ec646829bf7b17fadd",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "9bbae5e76bb61d1a36a47809acd749b9313ed78778b1d4ec646829bf7b17fadd",
       "published_at": "2026-09-18T08:11:32Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260917": {
       "version": "20260917",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260917/xbuildenv.tar.bz2",
-      "sha256": "a95c1879ef1dca458a5adea35ea8de1ce4cc8eea073a9ade7c231d77c7fe2f82",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "a95c1879ef1dca458a5adea35ea8de1ce4cc8eea073a9ade7c231d77c7fe2f82",
       "published_at": "2026-09-17T08:40:08Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260916": {
       "version": "20260916",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260916/xbuildenv.tar.bz2",
-      "sha256": "8578f2c669b411ceff922b7caf68ef9576ce2bcec3db2ffddd166cba2aea9da7",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "8578f2c669b411ceff922b7caf68ef9576ce2bcec3db2ffddd166cba2aea9da7",
       "published_at": "2026-09-16T08:33:14Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260915": {
       "version": "20260915",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260915/xbuildenv.tar.bz2",
-      "sha256": "f8037b0a6ae45cc3b8fa9e605a9a91f6b92a0651eabfbd3bc93d0ebe3bff55c1",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "f8037b0a6ae45cc3b8fa9e605a9a91f6b92a0651eabfbd3bc93d0ebe3bff55c1",
       "published_at": "2026-09-15T08:40:02Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260914": {
       "version": "20260914",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260914/xbuildenv.tar.bz2",
-      "sha256": "35bb2bdd40d64802fe745cfa4bb2d552ed25c70773e66ee761ede8cad731e2af",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "35bb2bdd40d64802fe745cfa4bb2d552ed25c70773e66ee761ede8cad731e2af",
       "published_at": "2026-09-14T08:44:52Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260913": {
       "version": "20260913",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260913/xbuildenv.tar.bz2",
-      "sha256": "9de78ec7419f5a86d16a6f7b774ede156f0c489d460af54dac33f5794bcd1821",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "9de78ec7419f5a86d16a6f7b774ede156f0c489d460af54dac33f5794bcd1821",
       "published_at": "2026-09-13T08:18:28Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260912": {
       "version": "20260912",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260912/xbuildenv.tar.bz2",
-      "sha256": "e0876cf75c34b0467af0761da41db9cbb553a32d2dcde271efffceb28d113602",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "e0876cf75c34b0467af0761da41db9cbb553a32d2dcde271efffceb28d113602",
       "published_at": "2026-09-12T07:59:43Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260911": {
       "version": "20260911",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260911/xbuildenv.tar.bz2",
-      "sha256": "2dd3c2c9ecf33bb0dfb448f4f7d232bd294626b83af31259350b3eca7d7627de",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "2dd3c2c9ecf33bb0dfb448f4f7d232bd294626b83af31259350b3eca7d7627de",
       "published_at": "2026-09-11T08:09:36Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260910": {
       "version": "20260910",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260910/xbuildenv.tar.bz2",
-      "sha256": "7485c5a91195825442df0ef43f0218861dd58118c9c399f4b7ec1df96b7832ac",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "7485c5a91195825442df0ef43f0218861dd58118c9c399f4b7ec1df96b7832ac",
       "published_at": "2026-09-10T08:10:05Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260909": {
       "version": "20260909",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260909/xbuildenv.tar.bz2",
-      "sha256": "68b8e7a69bd2465ebac8792afa611ee8078ed6f1b861f1a980d0006d31b80f83",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "68b8e7a69bd2465ebac8792afa611ee8078ed6f1b861f1a980d0006d31b80f83",
       "published_at": "2026-09-09T08:13:50Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260908": {
       "version": "20260908",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260908/xbuildenv.tar.bz2",
-      "sha256": "db1db7dcb8d1b9caa7044b887a86ab0671744d44481e493fa02b89f4831d8d92",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "db1db7dcb8d1b9caa7044b887a86ab0671744d44481e493fa02b89f4831d8d92",
       "published_at": "2026-09-08T08:04:27Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260907": {
       "version": "20260907",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260907/xbuildenv.tar.bz2",
-      "sha256": "4c66f831fcc36350e886dd8d3edb5a7ffb22f1a166f2ff030aa057d94682c3e5",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "4c66f831fcc36350e886dd8d3edb5a7ffb22f1a166f2ff030aa057d94682c3e5",
       "published_at": "2026-09-07T08:03:43Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260906": {
       "version": "20260906",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260906/xbuildenv.tar.bz2",
-      "sha256": "5b9e763941e51647764b4066f0444594682019c84c1ea6540d3df253b61c7df4",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "5b9e763941e51647764b4066f0444594682019c84c1ea6540d3df253b61c7df4",
       "published_at": "2026-09-06T07:56:50Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260905": {
       "version": "20260905",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260905/xbuildenv.tar.bz2",
-      "sha256": "03e8218bd99a77036ed2f15c959e7460d740eb1b52ad2a7465bd76246b11e227",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "03e8218bd99a77036ed2f15c959e7460d740eb1b52ad2a7465bd76246b11e227",
       "published_at": "2026-09-05T07:46:01Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260904": {
       "version": "20260904",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260904/xbuildenv.tar.bz2",
-      "sha256": "7237bf899487b116896359590b323b6655f2c9e96e309347e4052ce352ee3426",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "7237bf899487b116896359590b323b6655f2c9e96e309347e4052ce352ee3426",
       "published_at": "2026-09-04T08:10:26Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260903": {
       "version": "20260903",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260903/xbuildenv.tar.bz2",
-      "sha256": "eeb30f70bfbe90d4c278de4afa97e0a78b5f8e586930bf8defd56e55ad55c860",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "eeb30f70bfbe90d4c278de4afa97e0a78b5f8e586930bf8defd56e55ad55c860",
       "published_at": "2026-09-03T08:02:08Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260902": {
       "version": "20260902",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260902/xbuildenv.tar.bz2",
-      "sha256": "bfa1d308f33d78375f665bc3eb80f320fdac5d8070ae5ec054037ec948cd1b5c",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "bfa1d308f33d78375f665bc3eb80f320fdac5d8070ae5ec054037ec948cd1b5c",
       "published_at": "2026-09-02T07:58:49Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260901": {
       "version": "20260901",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260901/xbuildenv.tar.bz2",
-      "sha256": "0c467f9bda259afdeeda49a392461f5093791306f12b2310cf12ea11de59ca1e",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "0c467f9bda259afdeeda49a392461f5093791306f12b2310cf12ea11de59ca1e",
       "published_at": "2026-09-01T08:37:32Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260831": {
       "version": "20260831",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260831/xbuildenv.tar.bz2",
-      "sha256": "ff216ff3c5d74ded7e85dcd6dea54d496ec1b807ed2b54bd44708c2fe41d2306",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "ff216ff3c5d74ded7e85dcd6dea54d496ec1b807ed2b54bd44708c2fe41d2306",
       "published_at": "2026-08-31T09:35:15Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260830": {
       "version": "20260830",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260830/xbuildenv.tar.bz2",
-      "sha256": "7c19bfcb778ec43966f976a37bb66308a5a429eb058e66f778d57a68494adf9a",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "7c19bfcb778ec43966f976a37bb66308a5a429eb058e66f778d57a68494adf9a",
       "published_at": "2026-08-30T09:13:02Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260829": {
       "version": "20260829",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260829/xbuildenv.tar.bz2",
-      "sha256": "b3165328d5d241b4d29ef3aaff362d0145b71d22b41258b10218639c68072962",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "b3165328d5d241b4d29ef3aaff362d0145b71d22b41258b10218639c68072962",
       "published_at": "2026-08-29T10:03:37Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260828": {
       "version": "20260828",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260828/xbuildenv.tar.bz2",
-      "sha256": "288f6590f316fbafb36d00fa7284d25bc07fef0be3b1d4e8a35192c67265368c",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "288f6590f316fbafb36d00fa7284d25bc07fef0be3b1d4e8a35192c67265368c",
       "published_at": "2026-08-28T15:15:35Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260827": {
       "version": "20260827",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260827/xbuildenv.tar.bz2",
-      "sha256": "68a757cc397f084b95f6b6029ff207773b230828e2018de8818eb06db58818b6",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "68a757cc397f084b95f6b6029ff207773b230828e2018de8818eb06db58818b6",
       "published_at": "2026-08-27T13:50:41Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260826": {
       "version": "20260826",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260826/xbuildenv.tar.bz2",
-      "sha256": "5e2ff3593dba0150eab7ce1909bc0dbe84557cf303c5e30878af4af7f34d23ed",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "5e2ff3593dba0150eab7ce1909bc0dbe84557cf303c5e30878af4af7f34d23ed",
       "published_at": "2026-08-26T04:19:02Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260825": {
       "version": "20260825",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260825/xbuildenv.tar.bz2",
-      "sha256": "c9a725c3116ffc3ac593bfd751a6de82398a5d1e969ce736e79ae453ba9f5aba",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "c9a725c3116ffc3ac593bfd751a6de82398a5d1e969ce736e79ae453ba9f5aba",
       "published_at": "2026-08-25T04:11:55Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260824": {
       "version": "20260824",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260824/xbuildenv.tar.bz2",
-      "sha256": "cc7d3d2b0bd651b099a075ba5cd680ebc6241b25c2faa5053af4397df4c4bbe9",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "cc7d3d2b0bd651b099a075ba5cd680ebc6241b25c2faa5053af4397df4c4bbe9",
       "published_at": "2026-08-24T04:20:50Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260823": {
       "version": "20260823",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260823/xbuildenv.tar.bz2",
-      "sha256": "daa5b1fe47881404c4dec22a8001eb0beda14005ed4b17f39c012a82218916b1",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "daa5b1fe47881404c4dec22a8001eb0beda14005ed4b17f39c012a82218916b1",
       "published_at": "2026-08-23T04:16:03Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260822": {
       "version": "20260822",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260822/xbuildenv.tar.bz2",
-      "sha256": "f76f55a964afb8dd7054b8c2e7c322dfa64cc9465199e6849ca6fb8b193def24",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "f76f55a964afb8dd7054b8c2e7c322dfa64cc9465199e6849ca6fb8b193def24",
       "published_at": "2026-08-22T04:09:25Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260821": {
       "version": "20260821",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260821/xbuildenv.tar.bz2",
-      "sha256": "d6ea1594e97fc6fd36adde8449168ab4fec676d23cb6c6c0b103da57a86462d2",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "d6ea1594e97fc6fd36adde8449168ab4fec676d23cb6c6c0b103da57a86462d2",
       "published_at": "2026-08-21T04:17:14Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260820": {
       "version": "20260820",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260820/xbuildenv.tar.bz2",
-      "sha256": "501f9b78047a772cd8e1bf739ef392dd8f76445f3609c8fafb80172069748f0f",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "501f9b78047a772cd8e1bf739ef392dd8f76445f3609c8fafb80172069748f0f",
       "published_at": "2026-08-20T04:12:56Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260819": {
       "version": "20260819",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260819/xbuildenv.tar.bz2",
-      "sha256": "a7590fde9c0de55b53e916eced856c2d6da4330dee79e1fcf71b3247e320a73a",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "a7590fde9c0de55b53e916eced856c2d6da4330dee79e1fcf71b3247e320a73a",
       "published_at": "2026-08-19T04:12:53Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260816": {
       "version": "20260816",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260816/xbuildenv.tar.bz2",
-      "sha256": "052dacc1c8a5b39fbbd60d83af35e8fe77d4c5be8694d6d925c7ef37c7d7c0c0",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "052dacc1c8a5b39fbbd60d83af35e8fe77d4c5be8694d6d925c7ef37c7d7c0c0",
       "published_at": "2026-08-16T04:13:02Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260815": {
       "version": "20260815",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260815/xbuildenv.tar.bz2",
-      "sha256": "d4c7b351b8079a57a71d8fb57567a98c2e23e20616deb72a259a4ef658ac1fe7",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "d4c7b351b8079a57a71d8fb57567a98c2e23e20616deb72a259a4ef658ac1fe7",
       "published_at": "2026-08-15T04:05:00Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260814": {
       "version": "20260814",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260814/xbuildenv.tar.bz2",
-      "sha256": "061c9918d434ec610f95b0492215d4d6bfa3324eca0eb356d82dffd6739c8942",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "061c9918d434ec610f95b0492215d4d6bfa3324eca0eb356d82dffd6739c8942",
       "published_at": "2026-08-14T05:16:54Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260813": {
       "version": "20260813",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260813/xbuildenv.tar.bz2",
-      "sha256": "b0515fbb7889ce0c1d60b626a94371991ff36c13f9c3185f2fe48fd5d289f3bc",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "b0515fbb7889ce0c1d60b626a94371991ff36c13f9c3185f2fe48fd5d289f3bc",
       "published_at": "2026-08-13T05:19:36Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260812": {
       "version": "20260812",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260812/xbuildenv.tar.bz2",
-      "sha256": "ea34acbf56bac23955be3477b3d3ac0a14083eace050b720e7d574a608df834c",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "ea34acbf56bac23955be3477b3d3ac0a14083eace050b720e7d574a608df834c",
       "published_at": "2026-08-12T05:08:04Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260811": {
       "version": "20260811",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260811/xbuildenv.tar.bz2",
-      "sha256": "e857702f2ae4ac63271d4f38e954a307c8f7a8b117eadac66d90d961bb086dd7",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "e857702f2ae4ac63271d4f38e954a307c8f7a8b117eadac66d90d961bb086dd7",
       "published_at": "2026-08-11T04:47:01Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260810": {
       "version": "20260810",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260810/xbuildenv.tar.bz2",
-      "sha256": "d6eb0be00c20a1759d55779fa64db6b7520d80e8bfbfeff782ff63d6df75cfdd",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "d6eb0be00c20a1759d55779fa64db6b7520d80e8bfbfeff782ff63d6df75cfdd",
       "published_at": "2026-08-10T04:57:51Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260809": {
       "version": "20260809",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260809/xbuildenv.tar.bz2",
-      "sha256": "0fe1dc6614526d9f425cf960e606738182a6120fdf427a06be1d59fb4a5c2af4",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "0fe1dc6614526d9f425cf960e606738182a6120fdf427a06be1d59fb4a5c2af4",
       "published_at": "2026-08-09T04:49:20Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260808": {
       "version": "20260808",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260808/xbuildenv.tar.bz2",
-      "sha256": "5046e919e485821184ada3df55e92f9431fa48a2e3ea909ac54fc35dc7c1962a",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "5046e919e485821184ada3df55e92f9431fa48a2e3ea909ac54fc35dc7c1962a",
       "published_at": "2026-08-08T04:38:32Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260807": {
       "version": "20260807",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260807/xbuildenv.tar.bz2",
-      "sha256": "f69bfdb463bcd53ebf712c36dd337c228a327be2d78c640c4d2fa3a8151cc4c7",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "f69bfdb463bcd53ebf712c36dd337c228a327be2d78c640c4d2fa3a8151cc4c7",
       "published_at": "2026-08-07T05:26:07Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260806": {
       "version": "20260806",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260806/xbuildenv.tar.bz2",
-      "sha256": "f01834c0470a39ab13c21f95d1bdc36a5282113e9af9f9652c54a7ce882915a4",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "f01834c0470a39ab13c21f95d1bdc36a5282113e9af9f9652c54a7ce882915a4",
       "published_at": "2026-08-06T06:09:15Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260805": {
       "version": "20260805",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260805/xbuildenv.tar.bz2",
-      "sha256": "e8ca0a1a24c699e6f6911cbd0e6cee870cd73ca117b6c6dcc0bd96820d7739ff",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "e8ca0a1a24c699e6f6911cbd0e6cee870cd73ca117b6c6dcc0bd96820d7739ff",
       "published_at": "2026-08-05T06:12:41Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260804": {
       "version": "20260804",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260804/xbuildenv.tar.bz2",
-      "sha256": "629ac122d42dc65c11790889cfbf71095fd13b403aec0d98b489d7335b2cb703",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "629ac122d42dc65c11790889cfbf71095fd13b403aec0d98b489d7335b2cb703",
       "published_at": "2026-08-04T06:12:39Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260803": {
       "version": "20260803",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260803/xbuildenv.tar.bz2",
-      "sha256": "744920f33865cb3c518c50ce7f2b9159b4d6977f822b14685d50c5494064dfd3",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "744920f33865cb3c518c50ce7f2b9159b4d6977f822b14685d50c5494064dfd3",
       "published_at": "2026-08-03T06:45:19Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260802": {
       "version": "20260802",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260802/xbuildenv.tar.bz2",
-      "sha256": "e5c80a1ff2c59cc0717728639624d334257f8b417d6566a2339ea5f8d916d835",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "e5c80a1ff2c59cc0717728639624d334257f8b417d6566a2339ea5f8d916d835",
       "published_at": "2026-08-02T06:22:35Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260801-abi_2026_5": {
       "version": "20260801-abi_2026_5",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260801-abi_2026_5/xbuildenv.tar.bz2",
-      "sha256": "900348115b3ed8c99e04dfc59d31235b764c6b0fd9c2b6d519e1c5ed45ad1749",
       "python_version": "3.14.2",
       "emscripten_version": "6.0.5",
+      "sha256": "900348115b3ed8c99e04dfc59d31235b764c6b0fd9c2b6d519e1c5ed45ad1749",
       "published_at": "2026-08-01T00:41:42Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260801": {
       "version": "20260801",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260801/xbuildenv.tar.bz2",
-      "sha256": "d7871fcbc171bfe11c1fc5d0f4384312caa9149fe488d766e154a568b65cfe98",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "d7871fcbc171bfe11c1fc5d0f4384312caa9149fe488d766e154a568b65cfe98",
       "published_at": "2026-08-01T06:22:52Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260731-abi_2026_5": {
       "version": "20260731-abi_2026_5",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260731-abi_2026_5/xbuildenv.tar.bz2",
-      "sha256": "fb42336f727d3e0185b29b87f80f2d1e8ec451f3d10efbd1f7f03c98cedc4c88",
       "python_version": "3.14.2",
       "emscripten_version": "6.0.5",
+      "sha256": "fb42336f727d3e0185b29b87f80f2d1e8ec451f3d10efbd1f7f03c98cedc4c88",
       "published_at": "2026-07-31T19:50:05Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260731": {
       "version": "20260731",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260731/xbuildenv.tar.bz2",
-      "sha256": "a25eee8f270cbff34ecea3ca9aa5621d4c578931a3e51cc2a5949997a11ec5a3",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "a25eee8f270cbff34ecea3ca9aa5621d4c578931a3e51cc2a5949997a11ec5a3",
       "published_at": "2026-07-31T06:32:29Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260730": {
       "version": "20260730",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260730/xbuildenv.tar.bz2",
-      "sha256": "e0aeaf8aaa746f3adee920eb862a2bb240283b81a0b48c3f7686ac7737210c83",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "e0aeaf8aaa746f3adee920eb862a2bb240283b81a0b48c3f7686ac7737210c83",
       "published_at": "2026-07-30T06:12:02Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260729": {
       "version": "20260729",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260729/xbuildenv.tar.bz2",
-      "sha256": "0f03826c534b59d9921d99f5d0b358b44a39d01944297ec0dacec3191518109f",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "0f03826c534b59d9921d99f5d0b358b44a39d01944297ec0dacec3191518109f",
       "published_at": "2026-07-29T06:18:35Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260728": {
       "version": "20260728",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260728/xbuildenv.tar.bz2",
-      "sha256": "340b2253891ebde08e42cd7a0b0799848765fc5e74ecd0cb71410e1d8ae30cc1",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "340b2253891ebde08e42cd7a0b0799848765fc5e74ecd0cb71410e1d8ae30cc1",
       "published_at": "2026-07-28T06:13:00Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260727-abi_2026_5": {
       "version": "20260727-abi_2026_5",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260727-abi_2026_5/xbuildenv.tar.bz2",
-      "sha256": "02c0fab1fdf115fad2674d8e663b7e890f8f69e2c4a062033666d786fb673adc",
       "python_version": "3.14.2",
       "emscripten_version": "6.0.4",
+      "sha256": "02c0fab1fdf115fad2674d8e663b7e890f8f69e2c4a062033666d786fb673adc",
       "published_at": "2026-07-27T08:21:00Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260727": {
       "version": "20260727",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260727/xbuildenv.tar.bz2",
-      "sha256": "9e3151dfaf80958adaccf05b8c86790ad4fb187aee01bfeb752b1d3658261ce8",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "9e3151dfaf80958adaccf05b8c86790ad4fb187aee01bfeb752b1d3658261ce8",
       "published_at": "2026-07-27T06:53:06Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260726": {
       "version": "20260726",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260726/xbuildenv.tar.bz2",
-      "sha256": "54a92bad7a3e20af28c7baadf7cd137845f4d153bfd005ba2ae9edc927441d4c",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "54a92bad7a3e20af28c7baadf7cd137845f4d153bfd005ba2ae9edc927441d4c",
       "published_at": "2026-07-26T06:26:06Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260725": {
       "version": "20260725",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260725/xbuildenv.tar.bz2",
-      "sha256": "898bddc4259cfe8e61ab608da86b271815e2ece95cd971b9238eb82cf864a8c6",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "898bddc4259cfe8e61ab608da86b271815e2ece95cd971b9238eb82cf864a8c6",
       "published_at": "2026-07-25T06:10:43Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260724": {
       "version": "20260724",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260724/xbuildenv.tar.bz2",
-      "sha256": "ec17abc086d46d7e6fd30dbbd4ca44e79524d84c601bd1c2c6f4721c3e3cf863",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "ec17abc086d46d7e6fd30dbbd4ca44e79524d84c601bd1c2c6f4721c3e3cf863",
       "published_at": "2026-07-24T06:15:29Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260723-abi_2026_5": {
       "version": "20260723-abi_2026_5",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260723-abi_2026_5/xbuildenv.tar.bz2",
-      "sha256": "5c90c5e0f71c608f3201b95f175f733ff3fdfc2f531bb8dd1d0d767da7faf3b2",
       "python_version": "3.14.2",
       "emscripten_version": "6.0.3",
+      "sha256": "5c90c5e0f71c608f3201b95f175f733ff3fdfc2f531bb8dd1d0d767da7faf3b2",
       "published_at": "2026-07-23T21:13:44Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260723": {
       "version": "20260723",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260723/xbuildenv.tar.bz2",
-      "sha256": "e014346a03c93a71d8e34a4ae40d8cc068dbb7b1922cc9e6df15b3be91b6a120",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "e014346a03c93a71d8e34a4ae40d8cc068dbb7b1922cc9e6df15b3be91b6a120",
       "published_at": "2026-07-23T06:17:44Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260722-abi_2026_5": {
       "version": "20260722-abi_2026_5",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260722-abi_2026_5/xbuildenv.tar.bz2",
-      "sha256": "0e34ad44f0c62cedc929b08e6fb117244d24ed5903dd5996bcb2a9f3437cd97a",
       "python_version": "3.14.2",
       "emscripten_version": "6.0.1",
+      "sha256": "0e34ad44f0c62cedc929b08e6fb117244d24ed5903dd5996bcb2a9f3437cd97a",
       "published_at": "2026-07-22T11:02:24Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260722": {
       "version": "20260722",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260722/xbuildenv.tar.bz2",
-      "sha256": "60716c2d171e61c947bc3ec27f6a6701bd070527b5a2892a3db2ca62b8722cfa",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "60716c2d171e61c947bc3ec27f6a6701bd070527b5a2892a3db2ca62b8722cfa",
       "published_at": "2026-07-22T06:16:02Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260721": {
       "version": "20260721",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260721/xbuildenv.tar.bz2",
-      "sha256": "4d4f0704eb0d3b03edd59902b538c22c4d0e2a7912e3b8fba3add4c91a7d621c",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "4d4f0704eb0d3b03edd59902b538c22c4d0e2a7912e3b8fba3add4c91a7d621c",
       "published_at": "2026-07-21T06:16:33Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260720": {
       "version": "20260720",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260720/xbuildenv.tar.bz2",
-      "sha256": "83a5649b5d29a4f9f0768de7fba026510346ea311a861348691c8f7f65e6f94a",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "83a5649b5d29a4f9f0768de7fba026510346ea311a861348691c8f7f65e6f94a",
       "published_at": "2026-07-20T06:34:03Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260718": {
       "version": "20260718",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260718/xbuildenv.tar.bz2",
-      "sha256": "0a2b3eb3f39e808b045bf3bf666ad9d4bcd018df4e841f04f51927dc859d7ae8",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "0a2b3eb3f39e808b045bf3bf666ad9d4bcd018df4e841f04f51927dc859d7ae8",
       "published_at": "2026-07-18T05:51:32Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260717": {
       "version": "20260717",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260717/xbuildenv.tar.bz2",
-      "sha256": "58e65b5fb5659eec72adf97382545cb951650610131f5da7faf11423c6dc21fb",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "58e65b5fb5659eec72adf97382545cb951650610131f5da7faf11423c6dc21fb",
       "published_at": "2026-07-17T06:08:54Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260716": {
       "version": "20260716",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260716/xbuildenv.tar.bz2",
-      "sha256": "d6d8ebeedd12e09411774c5ce7d09f3285cc078dfd68d8163b6d04fa43589dea",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "d6d8ebeedd12e09411774c5ce7d09f3285cc078dfd68d8163b6d04fa43589dea",
       "published_at": "2026-07-16T06:06:05Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260715": {
       "version": "20260715",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260715/xbuildenv.tar.bz2",
-      "sha256": "a698792ce299d8949306cb0a5f728d49fe7f12e8ec95ecb6ba2ad21d85154801",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "a698792ce299d8949306cb0a5f728d49fe7f12e8ec95ecb6ba2ad21d85154801",
       "published_at": "2026-07-15T05:57:00Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260714": {
       "version": "20260714",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260714/xbuildenv.tar.bz2",
-      "sha256": "2d840331bf8d1b67422cf097069c9e2f318e4dd26c7e5eeed62b353c9ffb4bc7",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "2d840331bf8d1b67422cf097069c9e2f318e4dd26c7e5eeed62b353c9ffb4bc7",
       "published_at": "2026-07-14T05:57:03Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260713": {
       "version": "20260713",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260713/xbuildenv.tar.bz2",
-      "sha256": "4efa0e5baafd02da6558343a5294334abefd980cb60926ab9ee86c8bdbb4e6e7",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "4efa0e5baafd02da6558343a5294334abefd980cb60926ab9ee86c8bdbb4e6e7",
       "published_at": "2026-07-13T06:35:22Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260712": {
       "version": "20260712",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260712/xbuildenv.tar.bz2",
-      "sha256": "f8a63000e3538d91ba3d6b09059ad6cd5e666f945dcabdd6792974c4b982d6cb",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "f8a63000e3538d91ba3d6b09059ad6cd5e666f945dcabdd6792974c4b982d6cb",
       "published_at": "2026-07-12T06:24:00Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260711": {
       "version": "20260711",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260711/xbuildenv.tar.bz2",
-      "sha256": "a1564a6d36abaf4bf78d29a2f02bc632754e7ced189a01971d7d9637d9074e0d",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "a1564a6d36abaf4bf78d29a2f02bc632754e7ced189a01971d7d9637d9074e0d",
       "published_at": "2026-07-11T06:05:37Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260710": {
       "version": "20260710",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260710/xbuildenv.tar.bz2",
-      "sha256": "583535b6c64715dd202e610003ab5d00fcc493ae7ddee26a82bb376266deeb0f",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "583535b6c64715dd202e610003ab5d00fcc493ae7ddee26a82bb376266deeb0f",
       "published_at": "2026-07-10T07:08:24Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260709": {
       "version": "20260709",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260709/xbuildenv.tar.bz2",
-      "sha256": "6b9afda200fe4a5500ac3634f3e915d6da1c5393ba259ab00a79a21d680b96f6",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "6b9afda200fe4a5500ac3634f3e915d6da1c5393ba259ab00a79a21d680b96f6",
       "published_at": "2026-07-09T07:09:16Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260708": {
       "version": "20260708",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260708/xbuildenv.tar.bz2",
-      "sha256": "1a7c5de2541af61487a4219b7e55952a2c800460436866397eb820f72a42b509",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "1a7c5de2541af61487a4219b7e55952a2c800460436866397eb820f72a42b509",
       "published_at": "2026-07-08T06:17:27Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260707": {
       "version": "20260707",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260707/xbuildenv.tar.bz2",
-      "sha256": "d8504cc8e3a09104fb2371388624fa2e744230763c9323efaa6cfde3f226ebc8",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "d8504cc8e3a09104fb2371388624fa2e744230763c9323efaa6cfde3f226ebc8",
       "published_at": "2026-07-07T07:11:37Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260706": {
       "version": "20260706",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260706/xbuildenv.tar.bz2",
-      "sha256": "585c06e65fd5a206851a06450def9cb748f671b6c163d5e53edbfbcd90aa7d14",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "585c06e65fd5a206851a06450def9cb748f671b6c163d5e53edbfbcd90aa7d14",
       "published_at": "2026-07-06T07:35:48Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260705": {
       "version": "20260705",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260705/xbuildenv.tar.bz2",
-      "sha256": "30b79a3c6da3dcea3c6c1b7db8aff7f5eb3d90ce9a32f288d67ddd11d642b32d",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "30b79a3c6da3dcea3c6c1b7db8aff7f5eb3d90ce9a32f288d67ddd11d642b32d",
       "published_at": "2026-07-05T07:05:52Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260703": {
       "version": "20260703",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260703/xbuildenv.tar.bz2",
-      "sha256": "970722f20885d196d40ae4cfb089ba5feef3d8a761d30d8a0b4355e48c1f91fb",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "970722f20885d196d40ae4cfb089ba5feef3d8a761d30d8a0b4355e48c1f91fb",
       "published_at": "2026-07-03T06:54:45Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260702": {
       "version": "20260702",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260702/xbuildenv.tar.bz2",
-      "sha256": "353b4e4762232fedcf0d82d3c9b3f0ab658c0cfc913066c4d86857b0406a2adc",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "353b4e4762232fedcf0d82d3c9b3f0ab658c0cfc913066c4d86857b0406a2adc",
       "published_at": "2026-07-02T07:05:00Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260701": {
       "version": "20260701",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260701/xbuildenv.tar.bz2",
-      "sha256": "34e0d7ca474358f50b3bd5cb6b990c76c4f3ff25f4c3ae9bc2178eb34a1ad7b3",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "34e0d7ca474358f50b3bd5cb6b990c76c4f3ff25f4c3ae9bc2178eb34a1ad7b3",
       "published_at": "2026-07-01T07:37:01Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260630": {
       "version": "20260630",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260630/xbuildenv.tar.bz2",
-      "sha256": "cb69750a1a0bb71f18641258cca52391ad14182d0b65de85880e86b5763ca599",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "cb69750a1a0bb71f18641258cca52391ad14182d0b65de85880e86b5763ca599",
       "published_at": "2026-06-30T07:19:23Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260629": {
       "version": "20260629",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260629/xbuildenv.tar.bz2",
-      "sha256": "868ed401168ef8f31059bbc8aec0324cc759f96625711176dc399170a35072fc",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "868ed401168ef8f31059bbc8aec0324cc759f96625711176dc399170a35072fc",
       "published_at": "2026-06-29T07:57:21Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260628": {
       "version": "20260628",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260628/xbuildenv.tar.bz2",
-      "sha256": "b3b96781c6ce5e9e4144669382cca0692b63927dde1f2da9ebb6eadd543631e4",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "b3b96781c6ce5e9e4144669382cca0692b63927dde1f2da9ebb6eadd543631e4",
       "published_at": "2026-06-28T07:27:36Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260627": {
       "version": "20260627",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260627/xbuildenv.tar.bz2",
-      "sha256": "0a16acbd773b4f6009870fa5e2ddc837ff936c55718e757539a156c2635d2693",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "0a16acbd773b4f6009870fa5e2ddc837ff936c55718e757539a156c2635d2693",
       "published_at": "2026-06-27T06:55:50Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260626": {
       "version": "20260626",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260626/xbuildenv.tar.bz2",
-      "sha256": "1823ab6466fc49a44cca17b1123014321b12ec60004d724bbe53b5c772ac8cb0",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "1823ab6466fc49a44cca17b1123014321b12ec60004d724bbe53b5c772ac8cb0",
       "published_at": "2026-06-26T07:16:56Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260625": {
       "version": "20260625",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260625/xbuildenv.tar.bz2",
-      "sha256": "951e82a834ef4b5bb1295e0bced5ddb90b54111936ec1953402a5690d84fe798",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "951e82a834ef4b5bb1295e0bced5ddb90b54111936ec1953402a5690d84fe798",
       "published_at": "2026-06-25T07:15:30Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260624": {
       "version": "20260624",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260624/xbuildenv.tar.bz2",
-      "sha256": "0d1f30d1681f9bb8786689c07a851b00c7420d93de06a96f3ee7c1de6e7ad7b7",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "0d1f30d1681f9bb8786689c07a851b00c7420d93de06a96f3ee7c1de6e7ad7b7",
       "published_at": "2026-06-24T07:08:47Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260623": {
       "version": "20260623",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260623/xbuildenv.tar.bz2",
-      "sha256": "a59c79833cbe7e4d2d529adbe3c00bb4a59bd1a4afc849d477ab83792a182f0a",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "a59c79833cbe7e4d2d529adbe3c00bb4a59bd1a4afc849d477ab83792a182f0a",
       "published_at": "2026-06-23T07:14:09Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260621": {
       "version": "20260621",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260621/xbuildenv.tar.bz2",
-      "sha256": "e9912b56dfceb3e2d802946121f6ed1ba94490a775fd7454e9dca1ad8e103272",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "e9912b56dfceb3e2d802946121f6ed1ba94490a775fd7454e9dca1ad8e103272",
       "published_at": "2026-06-21T07:58:45Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260620": {
       "version": "20260620",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260620/xbuildenv.tar.bz2",
-      "sha256": "ad3dc62183f3f7a02adbd794bfd6fd7fc545ee97ef38b3c09594e17a0112c940",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "ad3dc62183f3f7a02adbd794bfd6fd7fc545ee97ef38b3c09594e17a0112c940",
       "published_at": "2026-06-20T07:26:55Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260619": {
       "version": "20260619",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260619/xbuildenv.tar.bz2",
-      "sha256": "b110f6b26cd33eb4969888586c75425ef129824f0dcc7d116e0aff08a6d6e740",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "b110f6b26cd33eb4969888586c75425ef129824f0dcc7d116e0aff08a6d6e740",
       "published_at": "2026-06-19T09:02:05Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260618": {
       "version": "20260618",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260618/xbuildenv.tar.bz2",
-      "sha256": "1cbd545d4fa3b313516f15364c60064c3464e8d14116fbcf78ce7d55162460b1",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "1cbd545d4fa3b313516f15364c60064c3464e8d14116fbcf78ce7d55162460b1",
       "published_at": "2026-06-18T07:59:35Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260617": {
       "version": "20260617",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260617/xbuildenv.tar.bz2",
-      "sha256": "1e7629cc554df84839288ffba9a39fc1a325d7889375ce96eef72b2a93b13cad",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "1e7629cc554df84839288ffba9a39fc1a325d7889375ce96eef72b2a93b13cad",
       "published_at": "2026-06-17T08:56:22Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260616": {
       "version": "20260616",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260616/xbuildenv.tar.bz2",
-      "sha256": "5c9166c5ce1683d668fa847ed48f8edf919eb03e9abfe8dee451aed6debf447f",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "5c9166c5ce1683d668fa847ed48f8edf919eb03e9abfe8dee451aed6debf447f",
       "published_at": "2026-06-16T09:09:20Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260614": {
       "version": "20260614",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260614/xbuildenv.tar.bz2",
-      "sha256": "99dbfd5b87bf709ca8ee25ca0b1af86bdfaeed9f74da3537f121f5ae93767c48",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "99dbfd5b87bf709ca8ee25ca0b1af86bdfaeed9f74da3537f121f5ae93767c48",
       "published_at": "2026-06-14T07:48:02Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260611": {
       "version": "20260611",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260611/xbuildenv.tar.bz2",
-      "sha256": "a5970cc96a2dd8cc4db51bc2b23b5a4cb9d920f539e10f5b7b1fdea06a26a9df",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "a5970cc96a2dd8cc4db51bc2b23b5a4cb9d920f539e10f5b7b1fdea06a26a9df",
       "published_at": "2026-06-10T20:22:45Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260601": {
       "version": "20260601",
       "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260601/xbuildenv.tar.bz2",
-      "sha256": "a3b5198c89f35ea2cc8bc3ce452334a127542bb8701de57c04ff9f5608140420",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "a3b5198c89f35ea2cc8bc3ce452334a127542bb8701de57c04ff9f5608140420",
       "published_at": "2026-06-01T05:23:56Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260520": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260520/xbuildenv.tar.bz2",
       "version": "20260520",
-      "sha256": "c915d52085349a70392371bffffcf3c099dde9f57760b0136cd73f746cae781c",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260520/xbuildenv.tar.bz2",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "c915d52085349a70392371bffffcf3c099dde9f57760b0136cd73f746cae781c",
       "published_at": "2026-05-20T04:40:12Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260510": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260510/xbuildenv.tar.bz2",
       "version": "20260510",
-      "sha256": "eb780d30cfcd4fcc5070516293642504b33be122ea07bd7bc26f43a2938db263",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260510/xbuildenv.tar.bz2",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "eb780d30cfcd4fcc5070516293642504b33be122ea07bd7bc26f43a2938db263",
       "published_at": "2026-05-10T04:22:58Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260501": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260501/xbuildenv.tar.bz2",
       "version": "20260501",
-      "sha256": "5bd317a9074f2dce9e563a89d00f694c6aa5a12432d3b026dfeb4fee8b45d6d5",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260501/xbuildenv.tar.bz2",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "5bd317a9074f2dce9e563a89d00f694c6aa5a12432d3b026dfeb4fee8b45d6d5",
       "published_at": "2026-05-01T04:25:33Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260420": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260420/xbuildenv.tar.bz2",
       "version": "20260420",
-      "sha256": "d8ec3d84b6908f2a7c58a8aa5e5d85dfeb002f1d042f8d379d5ce18e60aa1ca3",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260420/xbuildenv.tar.bz2",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "d8ec3d84b6908f2a7c58a8aa5e5d85dfeb002f1d042f8d379d5ce18e60aa1ca3",
       "published_at": "2026-04-20T04:06:06Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260406": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260406/xbuildenv.tar.bz2",
       "version": "20260406",
-      "sha256": "ec1cf61cd8a14338fbea73c9eeb12f11ec7b6f8b52de4b524d61c25826358395",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260406/xbuildenv.tar.bz2",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "ec1cf61cd8a14338fbea73c9eeb12f11ec7b6f8b52de4b524d61c25826358395",
       "published_at": "2026-04-06T10:36:54Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260401": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260401/xbuildenv.tar.bz2",
       "version": "20260401",
-      "sha256": "9c9cd416c58b3d26088aaf977b7afbab76a5a569c3a13820d668cb52478733a9",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260401/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "9c9cd416c58b3d26088aaf977b7afbab76a5a569c3a13820d668cb52478733a9",
       "published_at": "2026-04-01T03:55:56Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260324_314_alpha": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260324_314_alpha/xbuildenv.tar.bz2",
       "version": "20260324_314_alpha",
-      "sha256": "d531386c120abb94874bad752cc6178ed2efc169db10aceb6e05a97a8de2b945",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260324_314_alpha/xbuildenv.tar.bz2",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "d531386c120abb94874bad752cc6178ed2efc169db10aceb6e05a97a8de2b945",
       "published_at": "2026-03-24T07:39:35Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260320_314_alpha2": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260320_314_alpha2/xbuildenv.tar.bz2",
       "version": "20260320_314_alpha2",
-      "sha256": "a8c9bd64f87a06e73bd5f505acade8c1359663b9810895e35f13932fa0ae2729",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260320_314_alpha2/xbuildenv.tar.bz2",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "a8c9bd64f87a06e73bd5f505acade8c1359663b9810895e35f13932fa0ae2729",
       "published_at": "2026-03-20T10:15:46Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260320_314_alpha": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260320_314_alpha/xbuildenv.tar.bz2",
       "version": "20260320_314_alpha",
-      "sha256": "bfda3435f6c531a421cc184acef45443f8f0d9fcabf3bbc61c8a571e3a7ee31d",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260320_314_alpha/xbuildenv.tar.bz2",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "bfda3435f6c531a421cc184acef45443f8f0d9fcabf3bbc61c8a571e3a7ee31d",
       "published_at": "2026-03-20T08:26:51Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260320": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260320/xbuildenv.tar.bz2",
       "version": "20260320",
-      "sha256": "b06ae2f937d99ab97a4fdcf9e8a87a189dd48072cc8d765ec41b349b0e6411c7",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260320/xbuildenv.tar.bz2",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.3",
+      "sha256": "b06ae2f937d99ab97a4fdcf9e8a87a189dd48072cc8d765ec41b349b0e6411c7",
       "published_at": "2026-03-20T03:10:15Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260301": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260301/xbuildenv.tar.bz2",
       "version": "20260301",
-      "sha256": "c3f9b081fec1391e67f024c3e6747b362d2ce9b38dd123cea64cfcb80b897ac3",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260301/xbuildenv.tar.bz2",
       "python_version": "3.14.2",
       "emscripten_version": "5.0.0",
+      "sha256": "c3f9b081fec1391e67f024c3e6747b362d2ce9b38dd123cea64cfcb80b897ac3",
       "published_at": "2026-03-01T03:22:56Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260220": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260220/xbuildenv.tar.bz2",
       "version": "20260220",
-      "sha256": "b4003d326727d9b26907dd225530cac94db45e9f82461a615753e0ea7e474a9b",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260220/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "5.0.0",
+      "sha256": "b4003d326727d9b26907dd225530cac94db45e9f82461a615753e0ea7e474a9b",
       "published_at": "2026-02-20T03:10:55Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260210": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260210/xbuildenv.tar.bz2",
       "version": "20260210",
-      "sha256": "39a8d6494809d26691e1f51c6bec242141f59554083b17cfe8a2777f4a62def5",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260210/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "39a8d6494809d26691e1f51c6bec242141f59554083b17cfe8a2777f4a62def5",
       "published_at": "2026-02-10T03:27:03Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260201": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260201/xbuildenv.tar.bz2",
       "version": "20260201",
-      "sha256": "54eab09eacbd73b1f327feddd07bc9f76e6af138e457fdc117e233aa46ecad21",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260201/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "54eab09eacbd73b1f327feddd07bc9f76e6af138e457fdc117e233aa46ecad21",
       "published_at": "2026-02-01T03:26:27Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260127": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260127/xbuildenv.tar.bz2",
       "version": "20260127",
-      "sha256": "211befd899ea318144e965082873dc22a3d4ceb56a37b40753128e15c7c94bf6",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260127/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "211befd899ea318144e965082873dc22a3d4ceb56a37b40753128e15c7c94bf6",
       "published_at": "2026-01-27T05:41:41Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260120": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260120/xbuildenv.tar.bz2",
       "version": "20260120",
-      "sha256": "e83195df3c82be40520f7f8ae20e139f45514a824fc7032dfe2bd3d74ec7c0d2",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260120/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "e83195df3c82be40520f7f8ae20e139f45514a824fc7032dfe2bd3d74ec7c0d2",
       "published_at": "2026-01-20T02:38:48Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260110": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260110/xbuildenv.tar.bz2",
       "version": "20260110",
-      "sha256": "90cd0aeae26c1661141590e10651f83ab390fdd5a84bce30aeedb91a4e6422f8",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260110/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "90cd0aeae26c1661141590e10651f83ab390fdd5a84bce30aeedb91a4e6422f8",
       "published_at": "2026-01-10T02:34:50Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20260101": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260101/xbuildenv.tar.bz2",
       "version": "20260101",
-      "sha256": "4d4760e6cfe0758ffe064745d4f3eb825055d0648236679326ff59db68c7b5ae",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20260101/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "4d4760e6cfe0758ffe064745d4f3eb825055d0648236679326ff59db68c7b5ae",
       "published_at": "2026-01-01T02:53:30Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20251220": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251220/xbuildenv.tar.bz2",
       "version": "20251220",
-      "sha256": "5230631c583a71576d5eb834ad0c2af85684aee65271ffe4a5340de3f95951d5",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251220/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "5230631c583a71576d5eb834ad0c2af85684aee65271ffe4a5340de3f95951d5",
       "published_at": "2025-12-20T02:29:47Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20251216": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251216/xbuildenv.tar.bz2",
       "version": "20251216",
-      "sha256": "dc74f097c4b4632f63ac3ab507c7c6c94654be4df6cf6f8c496a7674f7d5d306",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251216/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "dc74f097c4b4632f63ac3ab507c7c6c94654be4df6cf6f8c496a7674f7d5d306",
       "published_at": "2025-12-16T05:48:32Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20251210": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251210/xbuildenv.tar.bz2",
       "version": "20251210",
-      "sha256": "9371e4ab4c5e653afa2d6775fff66bf721d0c5dc620a1e5fd7362df44165ec8d",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251210/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "9371e4ab4c5e653afa2d6775fff66bf721d0c5dc620a1e5fd7362df44165ec8d",
       "published_at": "2025-12-10T02:34:02Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20251201": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251201/xbuildenv.tar.bz2",
       "version": "20251201",
-      "sha256": "819d799a1292e74bbfa645b3c0143ed05d56a3e0525784d36f9dc62aed053d51",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251201/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "819d799a1292e74bbfa645b3c0143ed05d56a3e0525784d36f9dc62aed053d51",
       "published_at": "2025-12-01T02:53:16Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20251120": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251120/xbuildenv.tar.bz2",
       "version": "20251120",
-      "sha256": "e2a1e688cdeb3ce0eb006e2f60a446241f3a654237567b3cf90f8515e743c50c",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251120/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "e2a1e688cdeb3ce0eb006e2f60a446241f3a654237567b3cf90f8515e743c50c",
       "published_at": "2025-11-20T02:26:40Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20251110": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251110/xbuildenv.tar.bz2",
       "version": "20251110",
-      "sha256": "87d5d195110eae468e471cf583456b1a457ef02799a2dfdaf295d4a293f6431c",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251110/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "87d5d195110eae468e471cf583456b1a457ef02799a2dfdaf295d4a293f6431c",
       "published_at": "2025-11-10T02:33:49Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20251101": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251101/xbuildenv.tar.bz2",
       "version": "20251101",
-      "sha256": "67c067ea2cd94b3924f8319fe5ab102746b5e43c1f5433f0f88b1f3f1a4b76ee",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251101/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "67c067ea2cd94b3924f8319fe5ab102746b5e43c1f5433f0f88b1f3f1a4b76ee",
       "published_at": "2025-11-01T02:31:59Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20251020": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251020/xbuildenv.tar.bz2",
       "version": "20251020",
-      "sha256": "e138b21ff2a08f744cd625bc071e19291094bf061ed486729a6eabe5f2f801bf",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251020/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "e138b21ff2a08f744cd625bc071e19291094bf061ed486729a6eabe5f2f801bf",
       "published_at": "2025-10-20T02:30:40Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20251010": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251010/xbuildenv.tar.bz2",
       "version": "20251010",
-      "sha256": "16844b0acbfaa13081cd99e0bc274bbc3f1376e2ff6998157a539ce97655b815",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251010/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "16844b0acbfaa13081cd99e0bc274bbc3f1376e2ff6998157a539ce97655b815",
       "published_at": "2025-10-10T02:20:53Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20251001": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251001/xbuildenv.tar.bz2",
       "version": "20251001",
-      "sha256": "12b47b6649a961d9a7c6fde2f1acd3d70fcb0ba7070653d32785b9cade2aab7a",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20251001/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "12b47b6649a961d9a7c6fde2f1acd3d70fcb0ba7070653d32785b9cade2aab7a",
       "published_at": "2025-10-01T02:31:28Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250920": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250920/xbuildenv.tar.bz2",
       "version": "20250920",
-      "sha256": "cfaa77b15f39e1c6e2646e94cdcf2f7be7b657a9f458b047e8f0c8681661eace",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250920/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "cfaa77b15f39e1c6e2646e94cdcf2f7be7b657a9f458b047e8f0c8681661eace",
       "published_at": "2025-09-20T02:17:04Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250910": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250910/xbuildenv.tar.bz2",
       "version": "20250910",
-      "sha256": "7cd9021585210476fbedf15a2bc3d711e6eb77adcdeb4af9445a81660eed9501",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250910/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "7cd9021585210476fbedf15a2bc3d711e6eb77adcdeb4af9445a81660eed9501",
       "published_at": "2025-09-10T02:17:36Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250901": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250901/xbuildenv.tar.bz2",
       "version": "20250901",
-      "sha256": "e61f18b2101cf5bc64d0481ace1e51596753e84694471c038f37c9cc2733cde3",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250901/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "e61f18b2101cf5bc64d0481ace1e51596753e84694471c038f37c9cc2733cde3",
       "published_at": "2025-09-01T02:37:11Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250820": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250820/xbuildenv.tar.bz2",
       "version": "20250820",
-      "sha256": "505ff461b4658d91eddb6cecea479fc906bdc0ebab696c961169baad998b2c50",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250820/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "505ff461b4658d91eddb6cecea479fc906bdc0ebab696c961169baad998b2c50",
       "published_at": "2025-08-20T02:27:13Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250810": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250810/xbuildenv.tar.bz2",
       "version": "20250810",
-      "sha256": "cfc5ac713f9ea6b046e8333722de923279404ee19366bf6166ee2484384e0e01",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250810/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "cfc5ac713f9ea6b046e8333722de923279404ee19366bf6166ee2484384e0e01",
       "published_at": "2025-08-10T02:53:47Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250801": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250801/xbuildenv.tar.bz2",
       "version": "20250801",
-      "sha256": "20e9ad52d8cf2fea9a40064bd4e7f52c2fce692684e054f12e01fe8e71ea21a7",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250801/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "20e9ad52d8cf2fea9a40064bd4e7f52c2fce692684e054f12e01fe8e71ea21a7",
       "published_at": "2025-08-02T08:24:49Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250703": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250703/xbuildenv.tar.bz2",
       "version": "20250703",
-      "sha256": "955c5306332ccf3b000742805acb162ffc363d06fb4de79ab7ac805b077d8390",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250703/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "955c5306332ccf3b000742805acb162ffc363d06fb4de79ab7ac805b077d8390",
       "published_at": "2025-07-02T23:27:43Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250701": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250701/xbuildenv.tar.bz2",
       "version": "20250701",
-      "sha256": "19ec1e9e92f92ba8cd93c5649b06246860f4122ccfd2e449d4d3239cdd69bfd1",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250701/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "19ec1e9e92f92ba8cd93c5649b06246860f4122ccfd2e449d4d3239cdd69bfd1",
       "published_at": "2025-07-01T02:43:20Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250626": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250626/xbuildenv.tar.bz2",
       "version": "20250626",
-      "sha256": "7193c4f3aede941077258956a6e6baba3b87e1d8ec94955e81baf39f94a3140d",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250626/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "7193c4f3aede941077258956a6e6baba3b87e1d8ec94955e81baf39f94a3140d",
       "published_at": "2025-06-26T13:54:14Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250620": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250620/xbuildenv.tar.bz2",
       "version": "20250620",
-      "sha256": "8f8229ae04219311d018b1bf523e00daabd044694ec01f717e28500d57832adf",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250620/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "8f8229ae04219311d018b1bf523e00daabd044694ec01f717e28500d57832adf",
       "published_at": "2025-06-20T02:30:10Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250610": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250610/xbuildenv.tar.bz2",
       "version": "20250610",
-      "sha256": "2e21c21519e7939f5fde1e802239890cba77f2fd2d4361ed29a401fa0ab55f3c",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250610/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "2e21c21519e7939f5fde1e802239890cba77f2fd2d4361ed29a401fa0ab55f3c",
       "published_at": "2025-06-10T02:34:10Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250604": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250604/xbuildenv.tar.bz2",
       "version": "20250604",
-      "sha256": "3d74e684c2ad3e7ffaa48f88cb27aefaf9b37798664bd7582c6e221dcfbc2fa4",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250604/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "3d74e684c2ad3e7ffaa48f88cb27aefaf9b37798664bd7582c6e221dcfbc2fa4",
       "published_at": "2025-06-04T14:57:16Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250601": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250601/xbuildenv.tar.bz2",
       "version": "20250601",
-      "sha256": "1ab5adabd3be59eb6b0c5fcf5415df8469906f8c0d74ef14987229eb1b88b89d",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250601/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "1ab5adabd3be59eb6b0c5fcf5415df8469906f8c0d74ef14987229eb1b88b89d",
       "published_at": "2025-06-01T02:52:33Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250523-emscripten_4.0.9": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250523-emscripten_4.0.9/xbuildenv.tar.bz2",
       "version": "20250523-emscripten_4.0.9",
-      "sha256": "9457f33caac8ff464ca209a0f6265bae9d5507d79ae7e23b85c1c0867591ca84",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250523-emscripten_4.0.9/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.9",
+      "sha256": "9457f33caac8ff464ca209a0f6265bae9d5507d79ae7e23b85c1c0867591ca84",
       "published_at": "2025-05-23T11:40:30Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250520": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250520/xbuildenv.tar.bz2",
       "version": "20250520",
-      "sha256": "867c27f0376581fcbfaea16f43ee3164c74f4fde29db2e3a396a54472c9491d6",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250520/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.8",
+      "sha256": "867c27f0376581fcbfaea16f43ee3164c74f4fde29db2e3a396a54472c9491d6",
       "published_at": "2025-05-20T02:28:24Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250510": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250510/xbuildenv.tar.bz2",
       "version": "20250510",
-      "sha256": "9a3fd725585ca721d4fefb1530030937271dc6f95695f92d9acc7d3e312a4f49",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250510/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.8",
+      "sha256": "9a3fd725585ca721d4fefb1530030937271dc6f95695f92d9acc7d3e312a4f49",
       "published_at": "2025-05-10T02:23:26Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250503": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250503/xbuildenv.tar.bz2",
       "version": "20250503",
-      "sha256": "fceb93b7558338bab3529068a95b289cc04f0cc2470f7cdd51fa232199ac1bda",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250503/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.8",
+      "sha256": "fceb93b7558338bab3529068a95b289cc04f0cc2470f7cdd51fa232199ac1bda",
       "published_at": "2025-05-03T02:34:17Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250501": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250501/xbuildenv.tar.bz2",
       "version": "20250501",
-      "sha256": "40b011a2781e712d9222b3c5d2a48c645170fe50b2f30a97b7fa1ac6898a2785",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250501/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.7",
+      "sha256": "40b011a2781e712d9222b3c5d2a48c645170fe50b2f30a97b7fa1ac6898a2785",
       "published_at": "2025-05-01T02:36:02Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250426": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250426/xbuildenv.tar.bz2",
       "version": "20250426",
-      "sha256": "401dd638cd45f35956c091de63f9b3ca4eae1d3ae64a5ef149d08164c50aff5e",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250426/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.7",
+      "sha256": "401dd638cd45f35956c091de63f9b3ca4eae1d3ae64a5ef149d08164c50aff5e",
       "published_at": "2025-04-25T23:56:04Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250420": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250420/xbuildenv.tar.bz2",
       "version": "20250420",
-      "sha256": "0ea213a6cf3acc4be881e48efb1fee335dac4c642086359654451b1fa0cd5888",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250420/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.6",
+      "sha256": "0ea213a6cf3acc4be881e48efb1fee335dac4c642086359654451b1fa0cd5888",
       "published_at": "2025-04-20T02:32:43Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250410": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250410/xbuildenv.tar.bz2",
       "version": "20250410",
-      "sha256": "8e6d75af7980833e1a31a653c89b6c7b1f4bfc3b94eb9bc0678d58942a6657e0",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250410/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.6",
+      "sha256": "8e6d75af7980833e1a31a653c89b6c7b1f4bfc3b94eb9bc0678d58942a6657e0",
       "published_at": "2025-04-10T02:22:48Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250407": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250407/xbuildenv.tar.bz2",
       "version": "20250407",
-      "sha256": "750de060238b330e7e9aca80397ca9ba8bed9084e4816c510eba988239f6be10",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250407/xbuildenv.tar.bz2",
       "python_version": "3.13.2",
       "emscripten_version": "4.0.6",
+      "sha256": "750de060238b330e7e9aca80397ca9ba8bed9084e4816c510eba988239f6be10",
       "published_at": "2025-04-07T12:25:26Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250320": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250320/xbuildenv.tar.bz2",
       "version": "20250320",
-      "sha256": "4963510489e2a6eb1ef84970bb8e8326fbcbff14c84052c5a5bf7ee11f1b4c5d",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250320/xbuildenv.tar.bz2",
       "python_version": "3.12.7",
       "emscripten_version": "3.1.74",
+      "sha256": "4963510489e2a6eb1ef84970bb8e8326fbcbff14c84052c5a5bf7ee11f1b4c5d",
       "published_at": "2025-03-20T02:16:08Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250313": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250313/xbuildenv.tar.bz2",
       "version": "20250313",
-      "sha256": "7f65c50245a288159e42638af5c81362a8bb17df1bd1e303f32227249c029dd2",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250313/xbuildenv.tar.bz2",
       "python_version": "3.12.7",
       "emscripten_version": "3.1.74",
+      "sha256": "7f65c50245a288159e42638af5c81362a8bb17df1bd1e303f32227249c029dd2",
       "published_at": "2025-03-13T13:19:19Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250307": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250307/xbuildenv.tar.bz2",
       "version": "20250307",
-      "sha256": "aa43d955cf61936e14e51290ffcfa47536c0fd1a7c5747d2fd03997afd6e3530",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250307/xbuildenv.tar.bz2",
       "python_version": "3.12.7",
       "emscripten_version": "3.1.74",
+      "sha256": "aa43d955cf61936e14e51290ffcfa47536c0fd1a7c5747d2fd03997afd6e3530",
       "published_at": "2025-03-07T09:42:09Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     },
     "20250228": {
-      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250228/xbuildenv.tar.bz2",
       "version": "20250228",
-      "sha256": "264eb71b562494cc6b575fa6d1fd5f2818c4277c99ac93ebbc73c63399726a7e",
+      "url": "https://github.com/pyodide/pyodide-build-environment-nightly/releases/download/20250228/xbuildenv.tar.bz2",
       "python_version": "3.12.7",
       "emscripten_version": "3.1.74",
+      "sha256": "264eb71b562494cc6b575fa6d1fd5f2818c4277c99ac93ebbc73c63399726a7e",
       "published_at": "2025-02-28T11:49:13Z",
-      "min_pyodide_build_version": "0.26.0",
-      "max_pyodide_build_version": null
+      "min_pyodide_build_version": "0.26.0"
     }
   }
 }
